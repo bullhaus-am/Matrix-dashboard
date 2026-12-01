@@ -1,0 +1,163 @@
+{
+ "session": "2026-11-30",
+ "meta": {
+  "profile": "daily",
+  "label": "nota diaria",
+  "model_requested": "claude-opus-5-5",
+  "model_served": "claude-opus-5-5",
+  "fell_back": false,
+  "effort": "medium",
+  "web_search": false,
+  "stop_reason": "end_turn",
+  "request_id": null,
+  "elapsed_s": 69.2,
+  "usage": {
+   "input_tokens": 34168,
+   "output_tokens": 6909,
+   "cache_creation_input_tokens": 4718,
+   "cache_read_input_tokens": 0,
+   "cost_usd": 0.2984
+  },
+  "generated_at": "2026-12-01T04:42:26",
+  "source": "api"
+ },
+ "output": {
+  "headline": "Small Cap vs Large Cap y Consumer Svcs vs Utils vuelven a Neutral el mismo día: la rotación del 23-11 se desarma, y el Trend Score de 40% depende de dos ratios a menos de 1% de su MA100 y de un IVV/GSG que mejora solo porque se desploman las commodities.",
+  "day_type": "transition",
+  "breakout_light": {
+   "color": "red",
+   "size_multiplier": "0",
+   "tilt_long": [
+    "ITB",
+    "INDA",
+    "RSPS",
+    "IHI",
+    "XLV/IYH (solo watchlist, net20 -1)"
+   ],
+   "tilt_avoid": [
+    "XLK",
+    "SOXX",
+    "ARKK",
+    "FFTY",
+    "MTUM",
+    "SLV",
+    "CPER",
+    "GBTC",
+    "ETHE",
+    "IWC"
+   ],
+   "rationale": "FFTY/IVV lleva 100 sesiones Bearish y ARKK/IVV 20. Small Cap vs Large Cap perdió el Bullish hoy (band 95→69). QQQJ/QQQ es el único par de riesgo en Bullish. HYG/IEI está Bearish hace 6 sesiones, con HYG-IEF en -1.48 a 1m. El régimen Bonds está en el día 20 y no hay countdown hacia Stocks (0 sesiones ≥70%). La amplitud está rota fuera de EE.UU.: Country/Region 9% sobre SMA50 y Commodity/REIT 11%. El 73% de los SPDR Sectors arriba de su SMA50 es defensivo: XLV rank 1, XLP 4, XLU climb30 +90. La acumulación neta solo aparece en ITB (net20 3), INDA (3), RSPS (2), IHI (2) y ESPO (2)."
+  },
+  "regime_read": "Bonds en el día 20 contra un promedio histórico de 70 sesiones para Bonds (29%). Llevamos 39 sesiones seguidas bajo 70%. El flip a Stocks no tiene fecha: exige 20 sesiones consecutivas ≥70% y el máximo de los últimos 60 días fue 70%. Para llegar a 70% faltan 3 puntos. Los 2 de IVV sobre su MA100 parecen lejanos: S&P Momentum está Bearish, IVV a -3.26% de su SMA50 y con la pendiente de la MA100 perdida el 20-11. El tercero tendría que salir de HYG/IEI, Bearish por debajo de la banda. En el sentido contrario, una caída de 0.6% en IJR/IVV o de 0.8% en RSPD/IDU baja el Trend a 30%.",
+  "insights": [
+   {
+    "title": "La rotación small/servicios del 23-11 se desarma en 5 sesiones",
+    "thesis": "La semana pasada leí el Bullish de Small vs Large como mega-cap cayendo y no small caps subiendo. Hoy perdió incluso eso: la banda pasó de 95 a 69 y RSPD/IDU volvió a Neutral en 76. Los dos siguen sumando punto al Trend porque están apenas arriba de su MA100, pero ya son puntos prestados. Las small caps no confirman: IWC -7.19% a 1m, ISCG rank 93 e ISCV net20 -2. El rebote de Consumer Svcs tampoco tiene volumen, con RSPD net20 0. Lo que sí sigue en pie es la debilidad de tech: XLK -14.25% a 1m y net50 -7, SOXX -19.49% a 1m.",
+    "evidence": [
+     "Small Cap vs Large Cap: Bullish→Neutral hoy, band 95→69",
+     "Consumer Svcs vs Utils: Bullish→Neutral hoy, band 76",
+     "IWC m1 -7.19, net20 -2; ISCV net20 -2",
+     "XLK m1 -14.25, vs_sma50 -10.96; SOXX m1 -19.49"
+    ],
+    "instruments": [
+     {
+      "ticker": "XLK",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "net50 -7, atr_ratio 1.38: distribución con volatilidad en expansión"
+     },
+     {
+      "ticker": "SOXX",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "-16.16% vs SMA50, sin base para entrar"
+     },
+     {
+      "ticker": "ISCV",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "no trade mientras Small vs Large siga en banda y net20 negativo"
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "Small Cap vs Large Cap vuelve a Bullish (band >100) con ISCV o IWC dando net5 positivo, y RSPD/IDU recupera Bullish en la misma semana.",
+    "status": "changed"
+   },
+   {
+    "title": "IVV/GSG Bullish es deflación de commodities, no apetito por acciones",
+    "thesis": "IVV/GSG recuperó el punto el 27-11 y hoy salió de la banda. Lo explica GSG con -12.77% a 1m, no IVV, que cae -4.88% en el mismo período. Lo mismo vale para IVV/GLD: GLD está en -9.88%. Copper vs Gold pasó a Bearish el 24-11, con CPER -16.99%, y TIP-IEF marca -1.33 a 1m. Eso es crecimiento e inflación cayendo a la vez, la lectura típica de Bonds. En ese contexto la duración sube en silencio: TLT y TLH escalaron más de 80 puestos en 30 días, TLT está +2.05% sobre su SMA50 e IVV/TLT lleva 9 sesiones Bearish. Dos de los cuatro puntos del Trend son entonces señales de activos reales cayendo, que el modelo cuenta como risk-on. La idea anterior sigue en pie y se refuerza.",
+    "evidence": [
+     "Stocks vs Commodities: Neutral→Bullish hoy",
+     "GSG m1 -12.77; IVV m1 -4.88",
+     "CPER/GLD Bearish desde 24-11; CPER m1 -16.99",
+     "TIP-IEF m1 -1.33; TLT climb30 +82, vs_sma50 +2.05",
+     "SLV net50 -12, vs_sma50 -20.85"
+    ],
+    "instruments": [
+     {
+      "ticker": "TLT",
+      "direction": "long",
+      "horizon": "weeks",
+      "note": "long chico de régimen Bonds; IVV/TLT Bearish 9 sesiones"
+     },
+     {
+      "ticker": "SLV",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "net50 -12, el peor perfil de distribución del universo"
+     },
+     {
+      "ticker": "CPER",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Copper vs Gold Bearish con atr_ratio 1.32"
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "TLT pierde su EMA20 (hoy +0.72%) mientras IVV/TLT vuelve a Neutral, o Copper vs Gold recupera la banda.",
+    "status": "changed"
+   },
+   {
+    "title": "Los análogos dan 0 de 5 con IVV positivo a 20 sesiones, pero son casi todos de 2008",
+    "thesis": "Los cinco análogos están en Bonds y ninguno dio vuelta el régimen dentro de 20 sesiones. La mediana a 20 sesiones es IVV -3.49%, TLT +1.94% y Trend -10 puntos, con un rango de IVV entre -19.51% y -1.83%. El match exacto (distancia 0.0) es el 27-08-2008, con IVV -5.34% y un drawdown de -9.49%. Pero cuatro de los cinco son de 2008 y comparan solo 11 pares, sin FFTY, ARKK ni QQQJ. Además estaban en el día 238 a 301 de Bonds, contra el día 20 de hoy. El único con 16 pares es el 11-12-2015: IVV -3.49% y Matrix -8. Como tasa base es coherente: en este estado no se compran breakouts.",
+    "evidence": [
+     "5/5 análogos en Bonds, 0% con flip en 20 sesiones",
+     "IVV 20d positivo: 0%; mediana -3.49%",
+     "2008-08-27: distancia 0.0, solo 11 pares, IVV 20d -5.34%",
+     "2015-12-11: 16 pares, IVV 20d -3.49%, Matrix -8"
+    ],
+    "instruments": [
+     {
+      "ticker": "IVV",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "no trade en breakouts de índice"
+     },
+     {
+      "ticker": "SPLV",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "rank 21, climb30 +73, net20 1: es el estilo que funciona en Bonds"
+     }
+    ],
+    "conviction": "low",
+    "invalidation": "S&P Momentum vuelve a Neutral y la Matrix sube a -3 o mejor dentro de 10 sesiones, algo que ningún análogo hizo.",
+    "status": "new"
+   }
+  ],
+  "watch_triggers": [
+   {
+    "signal": "Small Cap vs Large Cap (ISCB/ILCB, proxy IJR/IVV)",
+    "current": "Neutral, band_position 69 (ratio ~0.6% sobre su MA100), componente del Trend suma 1",
+    "trigger": "band_position <50 (ratio bajo la MA100) o vuelta a >100 (Bullish)",
+    "implication": "Si baja de 50, el Trend cae a 30% y la luz roja se refuerza: cero breakouts, recortar cualquier exposición en small caps. Si vuelve a Bullish junto con QQQJ/QQQ todavía Bullish, la luz sigue roja hasta que HYG/IEI salga de Bearish, pero se pueden armar watchlists en ITB e ISCV."
+   }
+  ],
+  "contradictions": [
+   "El 73% de los SPDR Sectors está sobre su SMA50 y el 82% sobre su EMA20, mientras IVV está a -3.26% de su SMA50 y la Matrix tiene 11 pares Bearish. Confío en la Matrix: la amplitud sectorial está sostenida por XLV, XLP, XLU y XLRE, la mediana net20 de los sectores es -1, y los cíclicos que pesan (XLK, XLI con net50 -5) están en distribución. Es una amplitud defensiva, no una ampliación del riesgo."
+  ],
+  "blind_spots": "El modelo lee el colapso de GSG y CPER como acciones ganando frente a activos reales: si la caída viene de oferta (petróleo) o de un dólar fuerte y no de demanda, IVV/GSG y IVV/GLD son puntos de Trend falsos y la lectura de 40% exagera la salud del mercado.",
+  "changes_vs_previous": "Desde el 25-11 el Trend sube de 30% a 40% porque IVV/GSG recuperó su MA100 el 27-11 y hoy pasó a Bullish en la Matrix. Small Cap vs Large Cap y Consumer Svcs vs Utils pierden el Bullish y quedan Neutral en 69 y 76. La Matrix vuelve a -7 tras -6 el 27-11. El régimen Bonds llega al día 20 y sigue sin sesiones ≥70%. La luz sigue roja. La lectura de small caps cambia de rotación relativa a rotación abortada. La de commodities se refuerza. La acumulación solo en defensivos, vivienda e India sigue en pie: ITB e INDA mantienen net20 3.",
+  "dashboard_one_liner": "Bonds día 20/70, Trend 40% frágil: Small vs Large y RSPD/IDU vuelven a Neutral, IVV/GSG Bullish por commodities cayendo. Luz roja 0x; duración y defensivos."
+ }
+}
