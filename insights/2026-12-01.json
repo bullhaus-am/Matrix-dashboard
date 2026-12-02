@@ -1,0 +1,159 @@
+{
+ "session": "2026-12-01",
+ "meta": {
+  "profile": "daily",
+  "label": "nota diaria",
+  "model_requested": "claude-opus-5-5",
+  "model_served": "claude-opus-5-5",
+  "fell_back": false,
+  "effort": "medium",
+  "web_search": false,
+  "stop_reason": "end_turn",
+  "request_id": null,
+  "elapsed_s": 60.1,
+  "usage": {
+   "input_tokens": 34356,
+   "output_tokens": 6513,
+   "cache_creation_input_tokens": 4718,
+   "cache_read_input_tokens": 0,
+   "cost_usd": 0.2913
+  },
+  "generated_at": "2026-12-02T00:21:08",
+  "source": "api"
+ },
+ "output": {
+  "headline": "HYG/IEI, RSPD/RSPS e IVV/TLT salen de Bearish a Neutral el mismo día y la Matrix pasa de -7 a -5, pero dos de esos tres cruces quedan pegados al borde (6 y 2) y el Trend Score de 40% sigue apoyado en ratios a menos de 0,5% de su MA100.",
+  "day_type": "transition",
+  "breakout_light": {
+   "color": "red",
+   "size_multiplier": "0",
+   "tilt_long": [
+    "XLV",
+    "IYH",
+    "XLP",
+    "SPLV",
+    "IHE",
+    "ITB"
+   ],
+   "tilt_avoid": [
+    "FFTY",
+    "ARKK",
+    "MTUM",
+    "XLK",
+    "SOXX",
+    "SLV",
+    "CPER",
+    "GLD",
+    "GBTC",
+    "ETHE"
+   ],
+   "rationale": "Sigue en rojo. FFTY/IVV lleva 101 sesiones Bearish y ARKK/IVV 21: el universo de breakouts no paga. Solo QQQJ/QQQ es Bullish (7 sesiones), y Small Cap vs Large Cap está Neutral a 54. El crédito dejó de empeorar, pero HYG/IEI entró a Neutral en band_position 6, a una sesión de volver a Bearish. Estamos en Bonds, día 21, sin ninguna sesión ≥70%. La amplitud que existe es defensiva: 82% de los SPDR sobre la SMA50, liderados por XLV rank 1, XLP rank 4 y XLU con climb30 93. En cambio XLK está -8,63% bajo su SMA50 con net50 -7. Los tilts long son vigilancia para cuando se habilite tamaño, no entradas hoy."
+  },
+  "regime_read": "Bonds, día 21, contra un promedio de 70 sesiones para Bonds (30% del ciclo). La cuenta hacia Stocks no arrancó: 0 sesiones ≥70%, así que el flip más temprano posible queda a 20 sesiones del primer día en 70%. Para llegar a 70% faltan 3 puntos sobre los 4 actuales. Lo más cercano es RSPD/RSPS, a ~0,8% bajo su MA100 (band 22), y HYG/IEI, a ~1,3% (band 6). Los 2 puntos de IVV sobre la MA100 también harían falta, con IVV todavía Bearish desde hace 11 sesiones. IMCG/IMCV lleva 34 sesiones Bearish y no aporta. Los análogos están los 5 en Bonds y solo 1 de 5 (2013-05-02) giró a Stocks dentro de 20 sesiones, a las 20 justas.",
+  "insights": [
+   {
+    "title": "Credito y acciones vs duración dejan de empeorar, pero entran a Neutral por la puerta de atrás",
+    "thesis": "Tres pares cruzaron de Bearish a Neutral hoy: HYG/IEI, RSPD/RSPS e IVV/TLT. Es el primer alivio del crédito desde octubre (el componente HYG/IEI no cambia desde el 12-10). Pero HYG/IEI quedó en 6 e IVV/TLT en 2, ambos con edge_flag near Bearish edge. Además el precio no muestra compra de riesgo. HYG cae -1,02% en el mes, IEI -0,75%, y el spread HYG-IEF a 1 mes es 0,0. IVV/TLT mejora porque TLT cae -1,98% en el mes, no porque IVV suba (-2,22%). Es estabilización relativa, no apetito. Hasta que HYG/IEI pase de 50 en la banda, no cambia el tamaño.",
+    "evidence": [
+     "HYG/IEI Neutral, band 6, 1 sesión",
+     "IVV/TLT Neutral, band 2, 1 sesión",
+     "RSPD/RSPS Neutral, band 22 (era 0 hace 5 sesiones)",
+     "Matrix -7 → -5",
+     "HYG m1 -1,02 vs IEI m1 -0,75; HYG-IEF m1 0,0"
+    ],
+    "instruments": [
+     {
+      "ticker": "HYG",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "Confirmación si HYG/IEI sostiene Neutral y sube de 50 en la banda; si vuelve a Bearish, el flip fue ruido."
+     },
+     {
+      "ticker": "TLT",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "No trade: climb30 85 pero net5 -1 y vs_ema20 -1,18; la duración no está acumulando."
+     }
+    ],
+    "conviction": "low",
+    "invalidation": "HYG/IEI o IVV/TLT vuelven a Bearish en las próximas 2 sesiones.",
+    "status": "new"
+   },
+   {
+    "title": "El 40% del Trend Score cuelga de ratios pegados a su MA100",
+    "thesis": "Sigue en pie la lectura del 30-11: IVV/GSG en positivo era deflación de commodities. Hoy pasó de Bullish a Neutral, con band de 86 a 53. El componente todavía suma 1 punto, pero el ratio está apenas ~0,1% sobre su MA100. Small Cap vs Large Cap está ~0,1% arriba (band 54) y RSPD/IDU ~0,4% arriba (band 63). De los 4 puntos, solo IVV/GLD (Bullish, 15 sesiones) tiene colchón. El Trend Score puede caer a 10% sin que nada se rompa. La mejora de RSPD/IDU (31 → 63) es lo único que va a favor.",
+    "evidence": [
+     "IVV/GSG Bullish → Neutral, band 53 (86 hace 5 sesiones)",
+     "Small Cap vs Large Cap band 54, 2 sesiones Neutral",
+     "RSPD/IDU band 63 (31 hace 5 sesiones)",
+     "IVV/GLD Bullish 15 sesiones",
+     "Trend 60d: mín 20%, máx 70%"
+    ],
+    "instruments": [
+     {
+      "ticker": "ISCV",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Small Cap vs Large Cap sin dirección; net20 -2."
+     },
+     {
+      "ticker": "GSG",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "m1 -10,16 y vs_sma50 -5,45; la mejora de IVV/GSG vino de acá."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "Small Cap vs Large Cap y RSPD/IDU vuelven a Bullish (band >100) sosteniendo el Trend en 40% o más con colchón.",
+    "status": "changed"
+   },
+   {
+    "title": "Liderazgo defensivo con acumulación; los análogos dan base rate mixta, no direccional",
+    "thesis": "La rotación de 30 días va a defensivos y duración: IDU climb30 95, XLU 93, SPLV 77, XLP 67. XLV, IYH y XLP ocupan el top 4 de cx. Con acumulación neta solo aparecen XLP (net50 3), SPLV (net50 2, net20 1), IHE (net50 2), ITB (net50 5, net20 2) e INDA (net50 5, net20 2). Cambia la lectura de análogos del 30-11, que daba 0 de 5 positivos. El set de hoy da 60% de IVV positivo a 20 sesiones, con mediana +1,21% y rango de -17,63% (2008-09-16) a +8,07% (2022-07-20). Las dos de 2008 comparan solo 11 pares. Es una base rate de dispersión alta, no una señal.",
+    "evidence": [
+     "XLV rank 1 cx 0,3073; XLP rank 4 climb30 67",
+     "SPLV net50 2 net20 1; ITB net50 5 net20 2",
+     "Análogos: 60% IVV>0 a 20, mediana +1,21%, peor drawdown -24,6%",
+     "Solo 2013-05-02 giró a Stocks, en 20 sesiones"
+    ],
+    "instruments": [
+     {
+      "ticker": "SPLV",
+      "direction": "long",
+      "horizon": "weeks",
+      "note": "Única exposición con tendencia + acumulación coherente con Bonds; tamaño reducido, fuera del esquema de breakouts."
+     },
+     {
+      "ticker": "XLP",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "Net50 3 pero net5 -1; esperar que recupere la EMA20 (-0,18%)."
+     },
+     {
+      "ticker": "XLK",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Net50 -7, vs_sma50 -8,63, climb30 -40."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "SPLV pierde la SMA50 (hoy +3,56%) o XLU/IDU pasan a distribución neta en net20.",
+    "status": "changed"
+   }
+  ],
+  "watch_triggers": [
+   {
+    "signal": "High Yield vs Treasuries (HYG/IEI)",
+    "current": "Neutral, band_position 6, 1 sesión",
+    "trigger": "Vuelta a Bearish (cae del borde) o subida por encima de 50 en la banda",
+    "implication": "Si vuelve a Bearish, rojo confirmado y el alivio de hoy se descarta. Si sube de 50 con IVV/TLT también fuera del borde, pasar a amarillo 0,5x, con tilt defensivo (SPLV, XLP, IHE)."
+   }
+  ],
+  "contradictions": [
+   "El 82% de los SPDR Sectors está sobre la SMA50, pero la Matrix marca -5 con FFTY/IVV Bearish hace 101 sesiones. Confío en la Matrix. Esa amplitud la ponen XLV, XLP, XLU e IDU, mientras XLK (-8,63%), SOXX (-11,49%) y MTUM (-8,24%) siguen bajo su SMA50: es amplitud defensiva, no de riesgo."
+  ],
+  "blind_spots": "Los flips de HYG/IEI e IVV/TLT dependen de movimientos de tasas largas. Un shock de política monetaria o de inflación que mueva la curva puede revertirlos en una sesión sin que el modelo lo anticipe.",
+  "changes_vs_previous": "Matrix -7 → -5. HYG/IEI, RSPD/RSPS e IVV/TLT pasan de Bearish a Neutral; IVV/GSG baja de Bullish a Neutral (band 53). El Trend Score sigue en 40%, sin cambios de componentes. La tesis de IVV/GSG como deflación de commodities sigue en pie, ahora con el punto en riesgo. Los análogos cambiaron de 0/5 a 3/5 con IVV positivo a 20 sesiones. El semáforo sigue en rojo.",
+  "dashboard_one_liner": "Rojo 0x. Bonds día 21/70. Crédito y IVV/TLT a Neutral pero pegados al borde (6 y 2); Trend 40% frágil. Solo defensivos con acumulación: SPLV, XLP, IHE."
+ }
+}
