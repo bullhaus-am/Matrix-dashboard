@@ -1,0 +1,381 @@
+{
+ "session": "2026-12-04",
+ "meta": {
+  "profile": "weekly",
+  "label": "nota semanal",
+  "model_requested": "claude-fable-5-1",
+  "model_served": "claude-fable-5-1",
+  "fell_back": false,
+  "effort": "high",
+  "web_search": false,
+  "stop_reason": "end_turn",
+  "request_id": null,
+  "elapsed_s": 345.9,
+  "usage": {
+   "input_tokens": 35885,
+   "output_tokens": 26573,
+   "cache_creation_input_tokens": 4474,
+   "cache_read_input_tokens": 0,
+   "cost_usd": 1.7434
+  },
+  "generated_at": "2026-12-05T04:47:09",
+  "source": "api"
+ },
+ "output": {
+  "headline": "Semana de churn en la banda sin cambio de fondo: Bonds día 24, Trend 30%, Matrix -7, y lo que importa no son los siete cruces de la semana sino que todo baja a la vez (IVV -5.03 a 1m, GLD -6.87, CPER -13.06, GBTC -39.27, solo 7% de la renta fija sobre su EMA20) con el cash en rank 8 y el liderazgo íntegramente defensivo; los análogos dan rebote de índice sin salida del régimen y la luz sigue roja.",
+  "day_type": "weekly",
+  "breakout_light": {
+   "color": "red",
+   "size_multiplier": "0",
+   "tilt_long": [
+    "XLP",
+    "XLV",
+    "IYH",
+    "IBB",
+    "IHE",
+    "INDA",
+    "SPLV",
+    "XLU",
+    "IDU"
+   ],
+   "tilt_avoid": [
+    "XLK",
+    "SOXX",
+    "IYW",
+    "QQQ",
+    "ARKK",
+    "FFTY",
+    "GBTC",
+    "ETHE",
+    "GLD",
+    "SLV",
+    "CPER",
+    "EEM",
+    "MCHI",
+    "ARGT",
+    "TAN",
+    "REM",
+    "HYG",
+    "EMB"
+   ],
+   "rationale": "Régimen Bonds día 24 con 0 sesiones del Trend Score en o sobre 70% (43 por debajo), Trend 30% y máximo de 50% en las últimas 20 sesiones. Pares de riesgo: FFTY/IVV Bearish 104 sesiones, ARKK/IVV Bearish 24, IVV Bearish 14; los dos Bullish (Small Cap vs Large Cap día 1, QQQJ/QQQ 10) son artefactos del denominador (QQQ -6.28 vs SMA50, XLK -10.31, IWC rank 115, QQQJ net50 -3). Crédito no confirma: HYG/IEI Neutral a 4 pegado al borde Bearish, HYG - IEF -0.66 a 1m y -1.81 a 3m, EMB - IEF -2.98 a 3m. Amplitud: Country/Region 18% sobre SMA50, Commodity/REIT 11%, Fixed Income 7% sobre EMA20; el 82% de sectores SPDR sobre SMA50 es equal-weight y no sostiene cap-weight. Apetito por riesgo: GBTC -39.27 a 1m con atr_ratio 1.571, ETHE -36.71. Ningún ETF del universo combina rank alto, net20 positivo y m1 positivo salvo IBB e INDA, y ambos están extendidos (7.97 y 6.85 sobre SMA50). Pasaría a yellow con HYG/IEI por encima de 50 dentro de la banda, IVV de vuelta a Neutral y Fixed Income con más de la mitad sobre su EMA20."
+  },
+  "regime_read": "Bonds, día 24, 34% del promedio de 70 sesiones de los regímenes Bonds completados; las dos últimas Bonds fueron una corta (2025-11-21 a 2025-12-31) y una larga (2026-02-13 a 2026-07-10), así que el promedio dice poco sobre la duración de ésta. El flip a Stocks exige 20 sesiones consecutivas con Trend en o sobre 70% y hoy la cuenta está en cero: el Trend está en 30%, tocó 50% una sola vez en 20 sesiones y el máximo de 60 días (70%) fue el que se perdió al entrar en Bonds. Para llegar a 70% hacen falta 4 puntos más y los dos más pesados son IVV sobre su MA100 (0 desde 2026-11-11) y la MA100 subiendo (0 desde 2026-11-20); eso no se recupera con un rebote de una semana porque la MA100 sigue girando hacia abajo con IVV a -3.41 de la SMA50. Aritmética mínima: aun con un V inmediato, la ventana de 20 sesiones recién empezaría a correr cuando el Trend cruce 70, o sea enero como muy temprano y sólo en el mejor escenario. Nada resetea un Bonds salvo esa racha; los análogos (0 de 5 con flip en 20 sesiones, mediana de Trend +10 puntos) dicen que el estado de hoy produce rebotes que no llegan ni cerca del umbral.",
+  "insights": [
+   {
+    "title": "Esto no es rotación: es liquidación cross-asset y el único activo que gana es el cash",
+    "thesis": "La lectura que las notas diarias no hicieron explícita: en un mes bajó todo lo que no fuera cash o defensivos. IVV -5.03, QQQ -5.43, GLD -6.87, SLV -11.54, CPER -13.06, GSG -4.8, GBTC -39.27, ETHE -36.71, TLT -1.53, HYG -1.51, EMB -2.59; en Fixed Income sólo el 7% está sobre su EMA20 y SHV (m1 0.0) es rank 8 del universo. No hay flight to duration (TLT - SHY -1.21 a 1m), no hay refugio en oro ni en cripto, y los breakevens caen (TIP - IEF -0.93 a 1m, -1.62 a 3m). Eso cambia cómo leer los tres puntos del Trend Score y los Bullish de la Matrix: IVV/GLD Bullish 18 sesiones, IVV/GSG a 84 de la banda y Small Cap vs Large Cap son todos numeradores que caen menos que su denominador. La tesis del denominador de las notas del 25-11 y 3-12 sigue en pie; lo que agrego es que el patrón de todo-baja-a-la-vez es un patrón de desapalancamiento, y en ese patrón las coberturas clásicas (GLD, TLT) no cubren hasta que el proceso termina. El mejor indicio de que termina sería ver a la renta fija larga y al crédito recuperar su EMA20 antes que las acciones, no al revés.",
+    "evidence": [
+     "Fixed Income: pct_above_ema20 7%, pct_above_sma50 53%; median_perf_1m -1.34",
+     "Commodity/REIT: pct_above_sma50 11%, median_perf_1m -7.31, median_net20 -2",
+     "SHV rank 8 (climb30 +23), SHY rank 22 (climb30 +39): el cash sube de ranking por default",
+     "GBTC m1 -39.27, vs_sma50 -34.76, atr_ratio 1.571; ETHE m1 -36.71, net20 -4",
+     "TLT - SHY m1 -1.21 / m3 -1.32; TIP - IEF -0.93 / -1.62; HYG - IEF -0.66 / -1.81",
+     "IVV/GLD Bullish 18 sesiones con GLD -6.87 a 1m y net50 -4; IVV/GSG Neutral a 84 con GSG -6.95 vs SMA50"
+    ],
+    "instruments": [
+     {
+      "ticker": "SHV",
+      "direction": "long",
+      "horizon": "weeks",
+      "note": "No es un trade, es el sizing: con breakouts en 0x el cash es la posición por default mientras el 93% de la renta fija esté bajo su EMA20."
+     },
+     {
+      "ticker": "TLT",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "Rank 31 con climb30 +86 y +0.81 sobre SMA50, pero m1 -1.53 y net5 -1; el análogo base da TLT +2.05 a 10 sesiones. Recién es cobertura si recupera la EMA20 (hoy -0.16) con IVV/TLT siguiendo Bearish."
+     },
+     {
+      "ticker": "GLD",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Como cobertura no funciona en liquidación: rank 108, climb30 -66, net50 -4. GDX - GLD +4.82 a 1m es lo único que apunta a un rebote del metal."
+     },
+     {
+      "ticker": "GBTC",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "-34.76 vs SMA50 con atr_ratio 1.571: el apetito por riesgo está en capitulación, no en base."
+     }
+    ],
+    "conviction": "high",
+    "invalidation": "Fixed Income con más del 50% sobre EMA20 y HYG - IEF positivo a 1m mientras IVV sigue bajo su MA100 (eso sería el refugio volviendo primero, el final típico de una liquidación); o, en sentido contrario, IVV/GLD perdiendo Bullish porque el oro rebota más que las acciones, que confirmaría que el Trend de 30% era ilusorio.",
+    "status": "new"
+   },
+   {
+    "title": "Liderazgo defensivo y de salud con acumulación de 50 días pero no de 20: sostener, no perseguir",
+    "thesis": "Sigue en pie la tesis del 1-12 y 3-12: los diez primeros del ranking son salud, consumo básico, farma, dispositivos, seguros y RSPS, con XLU/IDU trepando 98/99 posiciones y SPLV 78. Lo nuevo esta semana es la calidad de esa acumulación: la hay a 50 sesiones (XLP net50 3, XLV 2, IBB 2, IHE 2, SPLV 2, ITB 4) pero a 20 sesiones los mismos líderes están en -1 o 0 y los net5 son cero o negativos (XLP net5 -1), o sea que el dinero que entró ya entró y el liderazgo se sostiene por omisión. El único grupo con momentum absoluto, no sólo relativo, es biotecnología: IBB mom_rank 1, m1 +3.25, vs_sma50 7.97, net5 +1; y la contracara es que está extendido. Los spreads cíclico-defensivo confirman que la rotación está completa y madura: XLY - XLP -5.61 a 3m, XLI - XLU -6.22, RSPD/RSPS Bearish, RSPD/IDU Neutral a 9. En un rebote de índice como el que sugieren los análogos, estos nombres probablemente queden rezagados (son los que no cayeron), así que la posición correcta es mantener lo que hay, no abrir breakouts en XLP a +5.29 de la SMA50 con net20 -1.",
+    "evidence": [
+     "Top 10 por rank: XLV, IYH, XLP, IBB, ESPO, IHE, IHI, SHV, IAK, RSPS; XLE rank 11",
+     "IBB: rank 4, mom_rank 1, m1 +3.25, m3 +7.74, vs_sma50 7.97, net50 2, net5 +1, atr_ratio 1.024",
+     "XLP: rank 3, climb30 +51, vs_sma50 5.29, net50 3 pero net20 -1 y net5 -1",
+     "XLU climb30 +98, IDU +99, SPLV +78, XLRE +74, VNQ +73: rotación a bajo beta y rate-sensitives",
+     "XLY - XLP m3 -5.61, XLI - XLU m3 -6.22, ILCG - ILCV m3 -9.99",
+     "ITB: climb30 +89, net50 4, pero m1 -4.98 y net5 -1: la acumulación de vivienda es vieja"
+    ],
+    "instruments": [
+     {
+      "ticker": "IBB",
+      "direction": "long",
+      "horizon": "weeks",
+      "note": "Único grupo con m1 positivo, mom_rank 1 y net5 +1; no es breakout limpio por la extensión (7.97 sobre SMA50), entrada sólo en pullback a la EMA20 (hoy a +5.17)."
+     },
+     {
+      "ticker": "XLP",
+      "direction": "long",
+      "horizon": "weeks",
+      "note": "Sostener, no agregar: net20 -1 y net5 -1 con +5.29 sobre SMA50."
+     },
+     {
+      "ticker": "XLV",
+      "direction": "long",
+      "horizon": "weeks",
+      "note": "Rank 1 con cx 0.3063, el más alto del universo; net20 -1, m1 -2.26: líder por defecto, no por demanda nueva."
+     },
+     {
+      "ticker": "XLU",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "climb30 +98 con m1 +1.83; es la pata que dejó a RSPD/IDU en 9. Si el índice rebota, es lo primero que se vende."
+     },
+     {
+      "ticker": "ITB",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "net50 4 pero net5 -1 y m1 -4.98; dejó de ser el tilt del 25-11."
+     }
+    ],
+    "conviction": "high",
+    "invalidation": "XLY - XLP positivo a 1m con RSPD/RSPS de vuelta a Neutral, o XLV/XLP con net20 en -3 o peor: en ambos casos el liderazgo defensivo se está vendiendo, sea por rotación a riesgo o por liquidación de lo que quedaba.",
+    "status": "continuing"
+   },
+   {
+    "title": "Small Cap vs Large Cap y QQQJ/QQQ Bullish son el epicentro cayendo, no amplitud; las primeras señales de rebote están justo en el epicentro",
+    "thesis": "Sigue en pie desde el 25-11: los dos pares de riesgo en Bullish lo están porque el denominador es mega-cap tech en caída libre (XLK -10.31 vs SMA50 con climb30 -49 y net50 -7, QQQ -6.28 y net50 -7, SOXX -14.44, IYW -10.64), mientras los numeradores están flojos en términos absolutos (IWC rank 115 a -3.0 de la SMA50, ISCG rank 87, QQQJ rank 78 con net50 -3). Growth vs Value Bearish 37 sesiones y ILCG - ILCV -9.99 a 3m cuentan la misma historia. Lo que cambia esta semana es que los únicos net20 positivos del universo fuera de defensivos están en lo más castigado: EWY net20 2 / net5 2 a +3.01 de la EMA20, EWT net20 2 / net5 2 con atr_ratio 1.319, FFTY net20 2 / net5 1 a +2.26 de la EMA20, XLK net5 +1. Eso es compra en el fondo de semis y de growth, que es exactamente lo que esperarías antes de un rebote de índice como el de los análogos; pero son rank 104, 76 y 123, a -4.87, -11.33 y -4.6 de la SMA50, y un rebote desde ahí mejora el precio de IVV sin mejorar ninguna pareja de la Matrix porque FFTY/IVV y Growth vs Value necesitan recuperar más de 1.5% contra su MA100. Para un trader de breakouts, un rebote de los más vendidos es ruido: no genera setups, genera short squeezes.",
+    "evidence": [
+     "Small Cap vs Large Cap: Bullish día 1, tercer cambio en 9 sesiones (Bullish 23-11, Neutral 30-11, Bullish 4-12)",
+     "QQQJ/QQQ Bullish 10 sesiones; QQQJ rank 78, climb30 -17, net50 -3, vs_sma50 0.01",
+     "XLK rank 77, climb30 -49, m3 -14.03, net50 -7; SOXX rank 103, m3 -20.54, vs_sma50 -14.44",
+     "EWY net20 2, net5 2, vs_ema20 3.01; EWT net20 2, net5 2, atr_ratio 1.319; FFTY net20 2, net5 1",
+     "FFTY/IVV Bearish 104 sesiones desde 2026-07-10: nunca lideró en todo el régimen Stocks anterior",
+     "ARKK: m1 -10.43, vs_sma50 -10.2, net50 -5; ARKK/IVV Bearish 24 sesiones desde el flip a Bonds"
+    ],
+    "instruments": [
+     {
+      "ticker": "XLK",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Para breakouts, nada por debajo de -10 de la SMA50 con net50 -7; un rebote no es un setup."
+     },
+     {
+      "ticker": "SOXX",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "-14.44 vs SMA50, m3 -20.54, net20 0: el grupo que más cayó y todavía sin acumulación."
+     },
+     {
+      "ticker": "EWY",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "net5 2 y +3.01 sobre EMA20 con y +62.8: es la primera compra visible en semis Asia; sólo señal de rebote táctico, rank 104."
+     },
+     {
+      "ticker": "FFTY",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "net20 2 es el mejor net20 fuera de defensivos, pero rank 123 y cx -0.4786; si FFTY/IVV deja de ser Bearish ahí sí cambia la luz."
+     },
+     {
+      "ticker": "ISCV",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "+1.23 vs SMA50, net20 -2: el small-cap value es lo que hace Bullish al par, y no tiene compra."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "Small Cap vs Large Cap Bullish con IWC sobre su SMA50, ISCV/ISCG con net20 positivo y XLK dejando de caer: ahí la rotación es real y no artefacto. Al revés, QQQJ/QQQ volviendo a Neutral con QQQ rebotando confirma que todo era denominador.",
+    "status": "continuing"
+   },
+   {
+    "title": "Siete cruces en cinco sesiones para mover la Matrix de -7 a -7: dejar de leer flips dentro del 1% de la MA100",
+    "thesis": "La semana fue -7, -5, -6, -8, -7 en la Matrix con HYG/IEI, Small Cap vs Large Cap, RSPD/RSPS, RSPD/IDU, IVV/TLT, WOOD/GLD e IVV/GSG cambiando de signo, y varios dos veces. RSPD/IDU estaba a 100 hace cinco sesiones, fue Bearish el 3-12 y hoy es Neutral a 9; IVV/TLT salió de Bearish el 1-12 y volvió hoy; Small Cap vs Large Cap va por su tercer cambio en 9 sesiones. Las notas diarias narraron cada uno como transición y el balance de la semana es que ninguno transicionó: los cuatro Neutral están repartidos en dos pegados al borde Bearish (HYG/IEI 4, RSPD/IDU 9), uno pegado al Bullish por commodities (IVV/GSG 84) y uno en el medio (WOOD/GLD 52). La vara para la semana que viene es simple: la Matrix base es -8 o -9 si crédito y servicios caen de la banda y -7 si IVV/GSG compensa, y nada de eso es información porque son los mismos ratios oscilando a menos de 1.5% de su media. Lo que sí es información son los diez Bearish con racha larga (FFTY/IVV 104, ARGT/IVV 55, SLV/GLD 52, EEM/IVV 42, Growth vs Value 37, ARKK/IVV 24), que están en precio y no van a cambiar con un rebote de una semana. Conclusión operativa: no trade sobre la Matrix hasta que un par abandone la banda por el lado contrario a su tendencia de 100 sesiones, empezando por HYG/IEI por encima de 50 o IVV de vuelta a Neutral.",
+    "evidence": [
+     "score_last_20_sessions, últimas 5: -7, -5, -6, -8, -7; pairs_flipped_last_5_sessions: 7 pares",
+     "HYG/IEI Neutral a 4 (hace 5 sesiones 0), 4 sesiones; edge_flag near Bearish edge",
+     "RSPD/IDU Neutral a 9, día 1, venía de 100 hace 5 sesiones: swing de 3% del ratio en una semana",
+     "IVV/TLT Bearish día 1 tras Neutral 1-12 a 3-12; IVV/GSG Neutral a 84, día 4, tras Bullish",
+     "Bearish de racha larga: FFTY/IVV 104, ARGT/IVV 55, SLV/GLD 52, EEM/IVV 42, Growth vs Value 37, ARKK/IVV 24, IVV 14",
+     "Trend Score últimas 5: 40, 40, 20, 30, 30; los 3 puntos actuales son Small vs Large (desde 23-11), IVV/GLD (5-11) e IVV/GSG (recuperado 2-12)"
+    ],
+    "instruments": [
+     {
+      "ticker": "HYG",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "HYG/IEI a 4 de la banda: una sesión mala y vuelve a Bearish; es el único cruce que, si sube de 50, cambiaría la lectura."
+     },
+     {
+      "ticker": "RSPD",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "RSPD/IDU a 9: el punto del Trend Score ya está perdido; que vuelva a Bearish no agrega nada, que supere 50 sí."
+     },
+     {
+      "ticker": "GSG",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "IVV/GSG a 84: Bullish la semana que viene si GSG sigue cayendo; sumaría +1 a la Matrix sin decir nada de acciones."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "Que la Matrix se mueva más de 3 puntos en una dirección con pares de racha larga cambiando (IVV a Neutral, FFTY/IVV o Growth vs Value saliendo de Bearish): eso sería transición de verdad. Mientras los cambios vengan de HYG/IEI, RSPD/IDU, IVV/TLT y Small vs Large, es ruido de banda.",
+    "status": "changed"
+   },
+   {
+    "title": "Los análogos cambiaron de cara: ahora dan 4 de 5 con IVV positivo a 20 sesiones, pero el más cercano es 2008-08-11 y ninguno salió del régimen",
+    "thesis": "El 30-11 la nota dijo que los análogos eran casi todos de 2008; el set de hoy es otro: 2008-08-11 (distancia 5.136, el más cercano pero con sólo 11 pares comparables), 2022-07-21 (6.5), 2012-07-23 (6.557), 2012-06-28 (6.707) y 2018-10-31 (6.812). Los cinco en Bonds, 0 de 5 con flip en 20 sesiones, mediana IVV +4.45 a 20 (rango -5.91 a +7.3), peor drawdown -5.91, Trend +10 puntos y Matrix +4 de mediana. Es decir, la base rate de este estado es un rebote de índice de unos puntos que mejora la Matrix pero deja el Trend lejos de 70. Hay que leer la dispersión: los dos de 2012 vienen con racha corta bajo 70 (6 y 12 sesiones) y Matrix -7 como hoy, y dieron +4.45 y +5.28 con la Matrix subiendo 2 y 8; 2022-07-21 estaba en el día 133 de un Bonds largo con Trend +40 en 20 sesiones, un rebote de mercado bajista maduro, no comparable al día 24; 2018-10-31 estaba peor que hoy (Trend 0, Matrix -13) y dio +1.21 con drawdown -2.73; y el más cercano, agosto 2008, dio -5.91 con TLT +6.65. Cambio de opinión respecto de las notas de la semana: un rebote táctico de IVV es el escenario base, no el alternativo; lo que no cambia es que ese rebote no abre la luz, porque en ningún análogo el régimen flipó y la mediana del Trend a 20 sesiones es 40%. Las fechas también le dicen al lector que la ventana de 20 sesiones no mide lo que vino después, y tres de las cinco son fechas que conoce.",
+    "evidence": [
+     "summary: n 5, analogs_in_same_regime 5, pct_with_regime_flip_within_20 0, pct_ivv_positive_20 80",
+     "median_ivv_20 +4.45, range -5.91 a +7.3, worst_drawdown -5.91; median_tlt_10 +2.05, median_tlt_20 +1.41; median_gld_20 +2.28",
+     "2008-08-11: distancia 5.136, 11 pares, Bonds día 239, fwd_20 IVV -5.91, TLT +6.65, GLD -5.72",
+     "2022-07-21: Bonds día 133, Trend 40, fwd_20 IVV +7.3, Trend +40, Matrix +5, drawdown -1.97",
+     "2012-07-23 / 2012-06-28: Matrix -7 ambos, fwd_20 IVV +5.28 / +4.45, Matrix +8 / +2, drawdown -0.87 / 0.0",
+     "2018-10-31: Trend 0, Matrix -13, fwd_20 IVV +1.21, Trend +10, Matrix +4"
+    ],
+    "instruments": [
+     {
+      "ticker": "IVV",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "Base rate +2.18 a 10 y +4.45 a 20; no es trade de breakout, es el contexto para no shortear defensivos ni agregar coberturas en el piso."
+     },
+     {
+      "ticker": "TLT",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "4 de 5 análogos con TLT positivo a 10 sesiones (mediana +2.05); el único negativo es 2012-07-23 con -2.33."
+     },
+     {
+      "ticker": "GLD",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "Mediana +2.28 a 20 sesiones en 4 de 5: si el oro rebota más que IVV, el par IVV/GLD y el Trend de 30% pierden un punto."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "Matrix cayendo a -10 o peor con IVV/GLD perdiendo Bullish: el estado deja de parecerse a 2012 y pasa a parecerse a 2018-10-31 o al camino de 2008-08-11, donde el rebote no vino.",
+    "status": "changed"
+   },
+   {
+    "title": "Proxies de inflación en modo deflación: cobre y plata colapsan, breakevens caen y la curva no rally; INDA es el único país con compra",
+    "thesis": "CPER/GLD Bearish 8 sesiones con CPER - GLD -6.19 a 1m, SLV/GLD Bearish 52 con SLV - GLD -15.54 a 3m, TIP - IEF -0.93 / -1.62, GSG -4.8 a 1m: es un growth scare desapalancado, y lo incómodo es que la duración larga no lo recoge (TLT - SHY -1.21). El único indicio de reversión en metales es GDX - GLD +4.82 a 1m con GDX a +4.69 de la EMA20 y net5 +1, mineras adelantándose al metal, pero con net50 -4 y rank 82 es un rebote, no un giro. Del lado de países, con Country/Region en 18% sobre SMA50 y median_perf_1m -4.8, INDA es el único con tendencia, acumulación y precio a la vez: rank 18, climb30 +85, net50 5, net20 1, m1 +5.12, +6.85 sobre SMA50. Que lidere un importador de commodities mientras GSG y CPER se desploman es coherente con la lectura deflacionaria. Convicción baja porque es una sola posición en un grupo que el modelo tiene en Bearish (EEM/IVV 42 sesiones) y porque está extendida.",
+    "evidence": [
+     "CPER/GLD Bearish 8 sesiones; CPER m1 -13.06, vs_sma50 -10.97, net50 -7",
+     "SLV/GLD Bearish 52; SLV m3 -30.26, net50 -12, rank 126",
+     "TIP - IEF m1 -0.93 / m3 -1.62; TLT - SHY -1.21 / -1.32; EMB - IEF -1.74 / -2.98",
+     "GDX - GLD m1 +4.82; GDX vs_ema20 4.69, net5 +1, net50 -4",
+     "INDA: rank 18, climb30 +85, m1 +5.12, net50 5, net20 1, vs_sma50 6.85; Country/Region 18% sobre SMA50",
+     "MCHI rank 118 (m1 -9.66), EEM rank 93 (net50 -7), ILF rank 74 (vs_sma50 -9.62), ARGT rank 124"
+    ],
+    "instruments": [
+     {
+      "ticker": "INDA",
+      "direction": "long",
+      "horizon": "weeks",
+      "note": "Única acumulación nueva fuera de salud; entrada en pullback hacia la EMA20 (hoy a +1.41), no a +6.85 de la SMA50."
+     },
+     {
+      "ticker": "GDX",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "Mineras +4.82 sobre el oro a 1m: señal temprana de rebote del metal, todavía con net50 -4."
+     },
+     {
+      "ticker": "CPER",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "-10.97 vs SMA50, net20 -3; el cobre es el termómetro del growth scare y sigue bajando."
+     },
+     {
+      "ticker": "SLV",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "net50 -12, el peor del universo; SLV/GLD Bearish 52 sesiones."
+     }
+    ],
+    "conviction": "low",
+    "invalidation": "CPER - GLD positivo a 1m con TIP - IEF dejando de caer: el growth scare se revierte y el liderazgo defensivo pierde su motivo. Para INDA: cierre bajo la SMA50 o net20 negativo.",
+    "status": "new"
+   }
+  ],
+  "watch_triggers": [
+   {
+    "signal": "High Yield vs Treasuries (HYG/IEI)",
+    "current": "Neutral a 4 de la banda, 4 sesiones, HYG - IEF -0.66 a 1m",
+    "trigger": "Por debajo de 0 vuelve a Bearish (Matrix -8); por encima de 50 sería la primera señal de crédito estabilizándose",
+    "implication": "Es la puerta que las notas del 3-12 señalaron; hoy está cerrándose, no abriéndose. Bearish confirma la liquidación; arriba de 50 habilitaría yellow."
+   },
+   {
+    "signal": "Consumer Svcs vs Utils (RSPD/IDU)",
+    "current": "Neutral a 9, día 1; hace 5 sesiones estaba a 100",
+    "trigger": "Bajo 0 vuelve a Bearish; el punto del Trend Score recién vuelve con el ratio sobre su MA100",
+    "implication": "Un ratio que recorre 3% en una semana es ruido; no cambia sizing en ninguna dirección hasta que supere 50."
+   },
+   {
+    "signal": "Stocks vs Commodities (IVV/GSG)",
+    "current": "Neutral a 84, día 4; GSG -6.95 vs SMA50, net5 +1",
+    "trigger": "A 100 pasa a Bullish (+1 en Matrix); el punto del Trend ya está contado desde el 2-12",
+    "implication": "Mejora cosmética de la Matrix si las commodities siguen cayendo. Si GSG rebota (net5 +1), se pierde el punto y el Trend baja a 20%."
+   },
+   {
+    "signal": "Stocks vs Gold (IVV/GLD)",
+    "current": "Bullish 18 sesiones; GLD net5 +1, vs_ema20 +0.7, GDX - GLD +4.82 a 1m",
+    "trigger": "Oro rebotando más que IVV: el par entra a la banda y el Trend pierde 1 punto (20%)",
+    "implication": "Los análogos dan GLD +2.28 de mediana a 20 sesiones: el riesgo de perder este punto es la base rate, no la cola."
+   },
+   {
+    "signal": "Small Cap vs Large Cap (ISCB/ILCB, proxy IJR/IVV)",
+    "current": "Bullish día 1, tercer cambio de signo en 9 sesiones; IWC -3.0 vs SMA50",
+    "trigger": "Vuelta a Neutral si QQQ/XLK rebotan más que small caps",
+    "implication": "Un rebote de mega-cap tech le cuesta al Trend Score un punto aunque IVV suba: el modelo puede empeorar en un día de subida."
+   },
+   {
+    "signal": "S&P Momentum (IVV vs su MA100)",
+    "current": "Bearish 14 sesiones, IVV -3.41 vs SMA50, -1.01 vs EMA20, atr_ratio 1.179",
+    "trigger": "Vuelta a Neutral (ratio dentro de ±1.5% de la MA100); el componente de 2 puntos exige cerrar sobre la MA100",
+    "implication": "Es el único cambio que movería el Trend más de un punto de golpe (30% a 50%); sin eso el flip a Stocks no tiene aritmética."
+   },
+   {
+    "signal": "Cuenta regresiva del régimen",
+    "current": "0 sesiones en o sobre 70%, 43 por debajo, Trend 30%, Bonds día 24",
+    "trigger": "Trend en 70% durante 20 sesiones consecutivas",
+    "implication": "Enero como muy temprano y sólo con V inmediato; mientras la cuenta esté en cero, la luz no pasa de yellow aunque el índice rebote."
+   },
+   {
+    "signal": "Riesgo cripto (GBTC / ETHE)",
+    "current": "GBTC -39.27 a 1m con atr_ratio 1.571; ETHE -36.71 con net5 -2",
+    "trigger": "atr_ratio bajando de 1 con net5 dejando de ser negativo",
+    "implication": "Mientras el activo de más beta siga en expansión de volatilidad, el desapalancamiento no terminó."
+   },
+   {
+    "signal": "Compra en el epicentro (EWY, EWT, FFTY, XLK)",
+    "current": "EWY net5 2, EWT net5 2, FFTY net5 1, XLK net5 1; todos rank 76 a 123",
+    "trigger": "Un segundo net5 positivo la semana que viene con SOXX y QQQ recuperando la EMA20",
+    "implication": "Rebote táctico de índice; no abre breakouts porque ninguna pareja de la Matrix cruza con eso, pero sí frena a los defensivos."
+   }
+  ],
+  "contradictions": [
+   "SPDR Sectors 82% sobre SMA50 y 82% sobre EMA20 contra IVV Bearish 14 sesiones a -3.41 de la SMA50 y Country/Region 18%: la amplitud sectorial equal-weight dice que no hay crash, el índice cap-weight dice que mega-cap tech lo es (XLK -10.31, IYW -10.64, QQQ -6.28). Para el régimen confío en el índice, porque el modelo es cap-weighted y porque la median_perf_1m de los sectores es -1.68 con median_net20 -1: están sobre la media de 50 porque subieron antes, no porque compren ahora.",
+   "Small Cap vs Large Cap y QQQJ/QQQ Bullish contra IWC rank 115, ISCG 87, QQQJ 78 con net50 -3: confío en los absolutos. Un par de riesgo Bullish con el numerador bajo su SMA50 es el denominador cayendo, y los análogos del 25-11 y 30-11 ya mostraron que este par se desarma en 5 sesiones.",
+   "Trend Score 30% con 3 puntos de activos reales (IVV/GLD, IVV/GSG, Small vs Large) contra IVV -5.03 a 1m y la MA100 girando hacia abajo: los puntos son reales en la fórmula y falsos como lectura de fuerza. Confío en el componente IVV vs MA100 (0 desde 11-11) y en la MA100 (0 desde 11-20): hasta que esos 3 puntos vuelvan, el resto es contabilidad.",
+   "TLT rank 31 con climb30 +86 e IVV/TLT de vuelta a Bearish contra TLT -1.53 a 1m, -0.16 vs EMA20 y Fixed Income 7% sobre EMA20: la fuerza de TLT es relativa, no absoluta. Confío en el absoluto para la cobertura (todavía no cubre) y en el relativo para el régimen (IVV/TLT Bearish es coherente con Bonds). Los análogos (TLT +2.05 de mediana a 10) dan un leve empate a favor del rebote de bonos.",
+   "Análogos con 80% de IVV positivo a 20 sesiones y mediana +4.45 contra luz roja y Matrix -7: no es contradicción si se lee bien. Los análogos describen rebotes de índice con Trend +10 y Matrix +4 que en 0 de 5 casos salieron del régimen; la luz es para breakouts, no para dirección del índice. Confío en los dos: rebote probable, setups improbables.",
+   "ITB climb30 +89 y net50 +4 contra m1 -4.98 y net5 -1; XLP net50 3 contra net20 -1 y net5 -1: la acumulación de 50 días es vieja en vivienda y consumo básico. Confío en los net5/net20, con la salvedad de que la semana corta de Thanksgiving deprime el conteo de días con volumen creciente.",
+   "La nota del 3-12 cerró con el crédito como única puerta de salida; hoy HYG/IEI está a 4 de la banda y EMB - IEF -2.98 a 3m. Mantengo que es la puerta, pero la evidencia de la semana la muestra cerrándose; no la trato como señal de mejora hasta que supere 50."
+  ],
+  "blind_spots": "El modelo ve precios de cierre y nada más, y esta semana lo que no ve pesa más que lo habitual. Primero, no distingue una venta de todo por desapalancamiento forzado (posicionamiento, márgenes, fondos sistemáticos) de un cambio de expectativas: el patrón IVV -5, GLD -6.9, CPER -13, GBTC -39 y renta fija 93% bajo su EMA20 es consistente con lo primero, y lo primero termina abruptamente cuando termina, cosa que ningún ratio contra su MA100 anticipa. Segundo, política monetaria: diciembre tiene reunión de la Fed y el modelo no la ve; la combinación de breakevens cayendo (TIP - IEF -0.93) con la curva sin rally (TLT - SHY -1.21) es la que más depende de lo que haga o diga el banco central, y es la base de la lectura deflacionaria del insight 6 y de la pata TLT del insight 1. Tercero, FX: INDA, EWY, EWT y toda la categoría Country/Region al 18% sobre SMA50 incorporan dólar que no está en el payload; INDA puede ser rupia tanto como acciones indias. Cuarto, estacionalidad y volumen: los net5/net20 de esta semana cuentan sesiones con volumen creciente alrededor de Thanksgiving y subestiman acumulación y distribución por igual, así que los net5 positivos en EWY/EWT/FFTY y los net5 negativos en XLP son menos fiables que de costumbre. Quinto, este payload no trae el bloque liquidity_and_credit, de modo que no hay OAS ni liquidez neta para confirmar o refutar que HYG/IEI a 4 sea spread abriéndose o sólo duración; es la lectura de crédito la más expuesta. Sexto, el par Small Cap vs Large Cap corre con proxy IJR/IVV, y su tercer cambio de signo en 9 sesiones puede ser tanto ruido de proxy como ruido de mercado. Las lecturas más expuestas, en orden: la cobertura con TLT, el crédito como puerta, e INDA.",
+  "changes_vs_previous": "Lo que las notas de la semana acertaron: la luz roja todos los días (ninguna pareja de riesgo dejó de ser Bearish y el Trend no pasó de 40%); la tesis del denominador en IVV/GSG e IVV/GLD (hoy IVV/GSG a 84 con GSG -6.95 vs SMA50 y GLD -6.87 a 1m); la advertencia del 2-12 de que HYG/IEI e IVV/TLT estaban pegados al borde (IVV/TLT volvió a Bearish hoy y HYG/IEI sigue a 4); y la reversión de la reapertura cíclica del 1-12 (RSPD/RSPS Bearish, XLY - XLP -5.61 a 3m). Lo que sobre-leyeron: cada flip dentro de la banda como transición; RSPD/IDU fue declarado cierre completo de la rotación el 3-12 y hoy está en Neutral, Small Cap vs Large Cap fue desarmado el 30-11 y hoy está Bullish de nuevo; la Matrix terminó la semana en -7, donde la empezó, y la lección es no narrar pares a menos de 1.5% de su MA100. Lo que no vieron: que el movimiento de la semana no es rotación sino liquidación cross-asset con el cash como único ganador (GBTC -39.27, Fixed Income 7% sobre EMA20, SHV rank 8); trataron la debilidad de commodities como tecnicismo del Trend Score y no como el dato principal. Lo que cambio: los análogos ya no son casi todos de 2008 como dijo la nota del 30-11; el set de hoy (2008, 2022, 2012, 2012, 2018) da 80% de IVV positivo a 20 sesiones con mediana +4.45 y 0 de 5 flips, así que el rebote táctico de índice pasa a ser el escenario base y el régimen sigue sin salida; también bajo ITB de tilt (net5 -1, m1 -4.98) y subo IBB (mom_rank 1, m1 +3.25) como única fuerza absoluta.",
+  "dashboard_one_liner": "Bonds día 24, Trend 30%, Matrix -7: liquidación cross-asset con el cash ganando, liderazgo defensivo, pares Bullish por denominador. Luz roja 0x; análogos dan rebote sin salida del régimen."
+ }
+}
