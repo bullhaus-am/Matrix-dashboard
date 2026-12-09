@@ -1,0 +1,157 @@
+{
+ "session": "2026-12-08",
+ "meta": {
+  "profile": "daily",
+  "label": "nota diaria",
+  "model_requested": "claude-opus-5-5",
+  "model_served": "claude-opus-5-5",
+  "fell_back": false,
+  "effort": "medium",
+  "web_search": false,
+  "stop_reason": "end_turn",
+  "request_id": null,
+  "elapsed_s": 53.6,
+  "usage": {
+   "input_tokens": 34205,
+   "output_tokens": 5664,
+   "cache_creation_input_tokens": 4718,
+   "cache_read_input_tokens": 0,
+   "cost_usd": 0.2737
+  },
+  "generated_at": "2026-12-09T04:42:18",
+  "source": "api"
+ },
+ "output": {
+  "headline": "RSPD/IDU volvió a Neutral y la Matrix sube a -8, pero el rebote es de borde (10). Small Cap vs Large Cap cae de 92 a 78 y HYG/IEI sigue Bearish en 0: la luz sigue en rojo.",
+  "day_type": "transition",
+  "breakout_light": {
+   "color": "red",
+   "size_multiplier": "0",
+   "tilt_long": [
+    "XLV",
+    "XLP",
+    "IHE",
+    "SPLV",
+    "INDA"
+   ],
+   "tilt_avoid": [
+    "ARKK",
+    "SOXX",
+    "XLK",
+    "SLV",
+    "CPER",
+    "GBTC",
+    "ETHE",
+    "EEM",
+    "HYG"
+   ],
+   "rationale": "El crédito no confirma. HYG/IEI está Bearish con band 0 y su componente de Trend lleva 0 desde el 2026-10-12. De los pares de riesgo, FFTY/IVV acumula 106 sesiones Bearish y ARKK/IVV 26. QQQJ/QQQ es el único Bullish, y Small Cap vs Large Cap retrocede a 78 desde Bullish. La amplitud es angosta: Country/Region tiene 16% sobre SMA50 y SPDR Sectors 36% sobre EMA20. El liderazgo es todo defensivo: XLV rank 1, XLP 3 y XLU +100 puestos en 30 sesiones. No hay cuenta regresiva hacia Stocks (0 sesiones ≥70%). El rebote de RSPD/IDU a Neutral 10 no alcanza para pasar a amarillo."
+  },
+  "regime_read": "Bonds va por el día 26 contra un promedio de 70 para Bonds (37%). Trend está en 30% y lleva 45 sesiones bajo 70%, con 0 sesiones ≥70%: no corre ninguna cuenta hacia Stocks. El flip más temprano posible queda a más de 20 sesiones de distancia, después de que Trend toque 70%. Para llegar a 70% faltan 4 puntos. IVV tendría que recuperar la MA100 (2 puntos; hoy está más de 1,5% debajo, S&P Momentum Bearish 16 sesiones) y la MA100 volver a subir (1). A eso se suma un ratio más: el más cercano es RSPD/IDU, a unos 1,2% bajo su MA100 (band 10); HYG/IEI y RSPD/RSPS están fuera de la banda por abajo. Y el piso es frágil: si Small Cap vs Large Cap cruza su MA100 a la baja, Trend cae a 20%.",
+  "insights": [
+   {
+    "title": "Crédito y rotación defensiva: sigue en pie, el rebote de RSPD/IDU no cambia el cuadro",
+    "thesis": "Sigue en pie porque HYG/IEI no se movió del piso: band 0 hoy contra 6 hace 5 sesiones. RSPD/IDU volvió a Neutral, pero en 10, con flag de borde Bearish, y su componente de Trend sigue en 0. Es un rebote dentro de la banda, no una recuperación. Lo que sí sigue acumulando es el lado defensivo: XLU +100 e IDU +99 puestos, XLV, XLP e IHE en el top 6. HYG pierde 1,3% en el mes y sigue bajo su SMA50.",
+    "evidence": [
+     "HYG/IEI Bearish, band 0 (6 hace 5 sesiones)",
+     "RSPD/IDU Neutral band 10, near Bearish edge, giró hoy",
+     "XLU climb30 100, IDU climb30 99",
+     "XLP rank 3 net50 3; XLV rank 1 cx 0.3078",
+     "HYG m1 -1.32, vs_sma50 -0.67"
+    ],
+    "instruments": [
+     {
+      "ticker": "HYG",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Sin señal de giro en la banda."
+     },
+     {
+      "ticker": "XLP",
+      "direction": "long",
+      "horizon": "weeks",
+      "note": "Solo en pullback a la EMA20 (hoy +0.8%), sin agregar breakouts nuevos."
+     },
+     {
+      "ticker": "XLY",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "net20 -3; XLY-XLP -2.44 en el mes."
+     }
+    ],
+    "conviction": "high",
+    "invalidation": "HYG/IEI vuelve a Neutral por encima de 30 y RSPD/IDU supera 50 en la banda.",
+    "status": "continuing"
+   },
+   {
+    "title": "Small Cap vs Large Cap se desinfla: de 92 a 78 en una sesión",
+    "thesis": "Ayer era el único par de riesgo con chance de girar al alza. Hoy retrocede 14 puntos dentro de la banda. Su componente de Trend todavía suma 1, pero es uno de los 3 puntos que sostienen el 30%. IWC (rank 116, net20 -2) e ISCV (net20 -2) muestran distribución. Lo que mantiene arriba al ratio parece ser la caída de los large caps de tecnología (XLK -10.27% vs SMA50), no demanda de small caps.",
+    "evidence": [
+     "Small Cap vs Large Cap Neutral 78 (54 hace 5 sesiones, 92 ayer)",
+     "IWC rank 116 cx -0.3663",
+     "ISCV net20 -2",
+     "XLK vs_sma50 -10.27, net50 -7"
+    ],
+    "instruments": [
+     {
+      "ticker": "IWC",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Distribución y rank 116."
+     },
+     {
+      "ticker": "ISCV",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "Solo vale si el par vuelve sobre 100 (Bullish)."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "Que el par vuelva a Bullish (sobre el borde de +1,5%) con IWC acumulando.",
+    "status": "changed"
+   },
+   {
+    "title": "Análogos: sigue mandando 2008 y la base rate es negativa, pero el match es parcial",
+    "thesis": "Sigue en pie. Los 5 análogos están en Bonds y ninguno flipeó a Stocks en 20 sesiones. La mediana de IVV a 20 sesiones es -5.34% y solo 1 de 5 terminó positivo: 2022-07-21, +7.3%. El drawdown peor llegó a -23.54% (2008-09-23). Ojo con el peso de esos casos: los tres de 2008 comparan apenas 11 de 17 pares. TLT queda como cobertura modesta: mediana +2.52% a 10 sesiones y +0.4% a 20.",
+    "evidence": [
+     "2008-08-27 distance 0.5: IVV -5.34% a 20s",
+     "2022-07-21 distance 5.5: IVV +7.3% a 20s",
+     "pct_ivv_positive_20: 20",
+     "median_tlt_10_pct 2.52",
+     "TLT climb30 88, vs_sma50 +0.54"
+    ],
+    "instruments": [
+     {
+      "ticker": "IVV",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Base rate negativa a 20 sesiones."
+     },
+     {
+      "ticker": "TLT",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "Sube en el ranking pero m1 -1.88; sin señal de entrada propia."
+     }
+    ],
+    "conviction": "low",
+    "invalidation": "Que Trend suba a 50% o más con S&P Momentum de vuelta en Neutral; ahí el análogo relevante pasa a ser 2022.",
+    "status": "continuing"
+   }
+  ],
+  "watch_triggers": [
+   {
+    "signal": "Consumer Svcs vs Utils (RSPD/IDU)",
+    "current": "Neutral, band 10, near Bearish edge",
+    "trigger": "Bajo 0 vuelve a Bearish; sobre 50 empieza a contar como recuperación",
+    "implication": "Si cae, la Matrix vuelve a -9 y la luz roja se confirma: no hay breakouts. Si pasa 50 y HYG/IEI entra a la banda, revisar si corresponde amarillo 0.5x, aunque solo para defensivos."
+   }
+  ],
+  "contradictions": [
+   "IVV/GLD y IVV/GSG están Bullish y aportan 2 de los 3 puntos de Trend, mientras crédito, growth y riesgo están Bearish. Confío en el lado risk-off. Esos dos Bullish no muestran fuerza de las acciones: muestran el derrumbe de materias primas. SLV cae -13.12% y CPER -12.03% en el mes, GSG -6.36%, mientras IVV pierde -1.51%. Que las acciones caigan menos no es apetito por riesgo."
+  ],
+  "blind_spots": "La caída sincronizada de metales, cripto (GBTC -37.44% en el mes) y EM huele a dólar fuerte o a drenaje de liquidez, y el modelo no ve FX ni la Fed. Un giro de política en diciembre movería primero IVV/GLD e IVV/GSG, los dos puntos más expuestos del Trend.",
+  "changes_vs_previous": "La Matrix pasa de -9 a -8 porque RSPD/IDU volvió de Bearish a Neutral, aunque en 10. Small Cap vs Large Cap baja de 92 a 78. HYG/IEI sigue Bearish en 0. Trend no cambia (30%) y Bonds sigue en el día 26. La luz roja se mantiene y los análogos de 2008 siguen dominando.",
+  "dashboard_one_liner": "Bonds día 26/70, Trend 30%, Matrix -8. RSPD/IDU Neutral en 10 (borde), Small vs Large cae a 78, HYG/IEI Bearish. Luz roja: 0x en breakouts, solo defensivos."
+ }
+}
