@@ -1,0 +1,166 @@
+{
+ "session": "2026-12-10",
+ "meta": {
+  "profile": "daily",
+  "label": "nota diaria",
+  "model_requested": "claude-opus-5-5",
+  "model_served": "claude-opus-5-5",
+  "fell_back": false,
+  "effort": "medium",
+  "web_search": false,
+  "stop_reason": "end_turn",
+  "request_id": null,
+  "elapsed_s": 60.3,
+  "usage": {
+   "input_tokens": 34308,
+   "output_tokens": 6341,
+   "cache_creation_input_tokens": 4718,
+   "cache_read_input_tokens": 0,
+   "cost_usd": 0.2876
+  },
+  "generated_at": "2026-12-11T00:38:38",
+  "source": "api"
+ },
+ "output": {
+  "headline": "El crédito vuelve a Bearish un día después de salir: HYG/IEI cae a Bearish, Small Cap vs Large Cap pierde el Bullish y IVV/GSG le quita un punto al Trend, que baja a 20%. Luz roja, sin breakouts.",
+  "day_type": "transition",
+  "breakout_light": {
+   "color": "red",
+   "size_multiplier": "0",
+   "tilt_long": [
+    "TLT",
+    "TLH",
+    "IDU",
+    "XLU",
+    "XLV",
+    "IHE",
+    "INDA"
+   ],
+   "tilt_avoid": [
+    "HYG",
+    "XLK",
+    "SOXX",
+    "IYW",
+    "ARKK",
+    "GBTC",
+    "ETHE",
+    "SLV",
+    "CPER",
+    "EEM",
+    "IWC"
+   ],
+   "rationale": "FFTY/IVV lleva 108 sesiones Bearish y ARKK/IVV 28. HYG/IEI volvió hoy a Bearish desde Neutral, con HYG-IEF en -1.98 a 1m y -3.52 a 3m. QQQJ/QQQ Bullish y Small Cap vs Large Cap en 94 no cuentan como apetito: QQQ tiene net50 -8 y XLK está -12.54 vs SMA50. La amplitud está rota: Style 0% sobre SMA50, Country/Region 5% y SPDR Sectors 9% sobre EMA20. Matrix en -9, con 11 Bearish. Bonds lleva 28 sesiones sin cuenta hacia Stocks. Los tilts long van a watchlist, no a ejecución con tamaño."
+  },
+  "regime_read": "Bonds va por el día 28 contra un promedio de 70 para Bonds (40%), con 47 sesiones seguidas debajo de 70%. No hay cuenta hacia Stocks: hacen falta 20 sesiones consecutivas ≥70%, así que el flip más temprano posible queda a 20 sesiones y el reloj ni arrancó. El Trend está en 20% (solo Small vs Large y Stocks vs Gold). Para llegar a 70% faltan 5 puntos: IVV sobre su MA100 (2), la pendiente de la MA100 (1) y dos ratios más. Los candidatos más cercanos son IVV/GSG, Neutral en 27 y que perdió el punto hoy, y RSPD/IDU, Neutral en 14. IVV a -6.21% de su SMA50 deja los 3 puntos de IVV lejos. El techo de 60 días fue 70%.",
+  "insights": [
+   {
+    "title": "HYG/IEI vuelve a Bearish: la salida de ayer fue falsa",
+    "thesis": "Ayer HYG/IEI había salido a Neutral, pero en la zona baja de la banda. Hoy volvió a Bearish (posición 0, venía de 16 hace 5 sesiones). El crédito confirma la rotación a duración: TLT-SHY suma +0.92 a 1m, IVV/TLT lleva 5 sesiones Bearish y TLT sube 86 puestos en 30 días (vs_sma50 +2.15). EMB-IEF en -2.41 a 1m muestra que el castigo al spread no es solo doméstico. Con el componente High Yield vs Treasuries en 0 desde octubre, el Trend no tiene de dónde sacar puntos de riesgo. La rotación defensiva sigue en pie.",
+    "evidence": [
+     "HYG/IEI: Neutral→Bearish 2026-12-10",
+     "HYG-IEF m1 -1.98, m3 -3.52",
+     "EMB-IEF m1 -2.41",
+     "IVV/TLT Bearish 5 sesiones",
+     "TLT climb30 +86, vs_sma50 +2.15"
+    ],
+    "instruments": [
+     {
+      "ticker": "HYG",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Componente en 0 desde 2026-10-12, par otra vez Bearish."
+     },
+     {
+      "ticker": "TLT",
+      "direction": "long",
+      "horizon": "weeks",
+      "note": "Encaja con régimen Bonds, aunque cx ~0 y net20 -1: tamaño chico, sin perseguir."
+     },
+     {
+      "ticker": "TLH",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "Misma lectura con net50 +1."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "HYG/IEI vuelve a la banda y supera 50 de band_position, y IVV/TLT sale de Bearish.",
+    "status": "changed"
+   },
+   {
+    "title": "Small Cap vs Large Cap pierde el Bullish: era el denominador",
+    "thesis": "La tesis de ayer sigue en pie: el Bullish de Small Cap vs Large Cap venía de que caen las grandes, no de que suban las chicas, y por eso duró un día. Hoy está Neutral en 94, todavía sobre la MA100, así que mantiene el punto del Trend. No hay acumulación detrás: IWC tiene rank 117 y net20 -2, e ISCV net20 -2. Un regreso a Bullish no habilitaría breakouts en small caps. Lo único que agrega es frenar la caída del Trend.",
+    "evidence": [
+     "Small Cap vs Large Cap: Bullish→Neutral, band 94 (65 hace 5 sesiones)",
+     "IWC rank 117, cx -0.3907, net20 -2",
+     "ISCV net20 -2, vs_sma50 -2.85",
+     "QQQ net50 -8, IVV net50 -3"
+    ],
+    "instruments": [
+     {
+      "ticker": "IWC",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Fuerza relativa sin acumulación."
+     },
+     {
+      "ticker": "ISCV",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "Solo con net20 positivo y Small Cap vs Large Cap de nuevo Bullish."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "Small Cap vs Large Cap vuelve a Bullish con IWC o ISCV mostrando net20 positivo y el crédito fuera de Bearish.",
+    "status": "changed"
+   },
+   {
+    "title": "Real assets: cayó el primero de los dos puntos",
+    "thesis": "La tesis de ayer avanzó. IVV/GSG pasó de 97 a 27 en la banda y le sacó hoy un punto al Trend. Stocks vs Commodities está Neutral, y Wood vs Gold salió de Bearish (Neutral en 17). Solo queda Stocks vs Gold, Bullish desde hace 22 sesiones, y si cae el Trend baja a 10%. GLD, SLV y GDX marcan net5 +1 con GLD en atr_ratio 1.197: primer intento de piso. Igual GLD sigue rank 112 y SLV 128, así que no hay largo en metales. La señal es defensiva para el Trend.",
+    "evidence": [
+     "IVV/GSG band 27 (97 hace 5 sesiones), componente 1→0 hoy",
+     "Wood vs Gold Bearish→Neutral, band 17",
+     "Stocks vs Gold Bullish 22 sesiones",
+     "GLD net5 +1, atr_ratio 1.197; GSG m1 -4.75 vs IVV m1 -6.2"
+    ],
+    "instruments": [
+     {
+      "ticker": "GLD",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "Su rebote es lo que amenaza el último punto de real assets."
+     },
+     {
+      "ticker": "SLV",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Rank 128, net50 -9."
+     },
+     {
+      "ticker": "GDX",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "net5 +1 pero GDX-GLD -3.97 a 3m: no hay trade."
+     }
+    ],
+    "conviction": "low",
+    "invalidation": "IVV/GSG vuelve sobre 50 en la banda y recupera el punto del Trend.",
+    "status": "continuing"
+   }
+  ],
+  "watch_triggers": [
+   {
+    "signal": "Consumer Svcs vs Utils (RSPD/IDU)",
+    "current": "Neutral, band_position 14, near Bearish edge; IDU climb30 +104, XLU +103",
+    "trigger": "Pasa a Bearish (band 0) o sube por encima de 50",
+    "implication": "Si pasa a Bearish, la Matrix va a -10 y se confirma el liderazgo de utilities: luz en rojo y watchlist sobre IDU/XLU para pullbacks. Si sube sobre 50, es el primer ratio de riesgo que vuelve a sumar en el Trend, pero no cambia la luz mientras HYG/IEI esté Bearish."
+   }
+  ],
+  "contradictions": [
+   "QQQJ/QQQ Bullish y Small Cap vs Large Cap en 94 sugieren apetito por beta, pero HYG/IEI volvió a Bearish y ARKK/IVV y FFTY/IVV siguen Bearish. Confío en el crédito: los dos pares de riesgo positivos ganan porque el denominador cae (QQQ net50 -8, XLK -12.54 vs SMA50), no porque QQQJ (net20 -1) o IWC (net20 -2) acumulen. Los análogos dan base rate mixta: 5 episodios, todos en Bonds, 0% de flip en 20 sesiones. La mediana de IVV a 20 sesiones es +2.57% (60% positivos, rango -5.34% a +10.88%), pero el más cercano, 2008-08-27 con distancia 2.545, dio -5.34% con drawdown de -9.49%. Además los episodios de 2008 comparan solo 11 pares."
+  ],
+  "blind_spots": "Lo que más expone la lectura es un giro de tasas o de política monetaria que haga rebotar TLT y HYG a la vez: HYG/IEI, IVV/TLT y IVV/GSG son los pares que se dan vuelta primero ante un evento que el modelo no ve hasta el cierre.",
+  "changes_vs_previous": "Matrix de -8 a -9. HYG/IEI de Neutral a Bearish. Small Cap vs Large Cap de Bullish a Neutral (94). Wood vs Gold de Bearish a Neutral (17). Trend de 30% a 20% por la pérdida del punto IVV/GSG. La luz sigue en rojo.",
+  "dashboard_one_liner": "Bonds día 28/70, Trend 20%, Matrix -9: HYG/IEI otra vez Bearish, Small vs Large Neutral 94, IVV/GSG pierde punto. Luz roja 0x; vigilar RSPD/IDU en 14."
+ }
+}
