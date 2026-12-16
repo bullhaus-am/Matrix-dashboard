@@ -1,0 +1,157 @@
+{
+ "session": "2026-12-15",
+ "meta": {
+  "profile": "daily",
+  "label": "nota diaria",
+  "model_requested": "claude-opus-5-5",
+  "model_served": "claude-opus-5-5",
+  "fell_back": false,
+  "effort": "medium",
+  "web_search": false,
+  "stop_reason": "end_turn",
+  "request_id": null,
+  "elapsed_s": 63.0,
+  "usage": {
+   "input_tokens": 34274,
+   "output_tokens": 6723,
+   "cache_creation_input_tokens": 4718,
+   "cache_read_input_tokens": 0,
+   "cost_usd": 0.2951
+  },
+  "generated_at": "2026-12-16T01:33:19",
+  "source": "api"
+ },
+ "output": {
+  "headline": "El Trend cae a 30% porque Consumer Svcs vs Utils perdió su punto, y los dos pilares que lo sostenían (Stocks vs Gold y Stocks vs Commodities) salieron de Bullish el mismo día; Matrix -10 con un solo par Bullish.",
+  "day_type": "transition",
+  "breakout_light": {
+   "color": "red",
+   "size_multiplier": "0",
+   "tilt_long": [
+    "INDA",
+    "IEF",
+    "TLT"
+   ],
+   "tilt_avoid": [
+    "XLK",
+    "SOXX",
+    "FFTY",
+    "ARKK",
+    "GBTC",
+    "ETHE",
+    "SLV",
+    "CPER",
+    "EWT",
+    "EEM"
+   ],
+   "rationale": "Risk pairs: FFTY/IVV Bearish 111 sesiones, ARKK/IVV Bearish 31, Small vs Large Neutral cediendo de 78 a 61; el único Bullish, QQQJ vs QQQ, refleja que QQQ cae más (-8.0% vs -3.7% m1), no apetito de riesgo. Crédito: HYG/IEI Bearish 4 sesiones, HYG-IEF -3.4 m1. Breadth: SPDR Sectors 0% sobre EMA20, Style 0% sobre SMA50, Country 2%. Trend 30% y Matrix -10. Solo INDA combina trend y acumulación (+6.0% sobre SMA50, net50 +5, rank 7); IEF/TLT entran como cobertura, no como breakout."
+  },
+  "regime_read": "Bonds día 31 contra un promedio de 70 para Bonds (44%): régimen joven y sin cuenta regresiva hacia Stocks (0 sesiones ≥70%); aunque el Trend saltara a 70% mañana, no hay flip posible antes de 20 sesiones, o sea mediados de enero. Para volver a 70% faltan +4 puntos: IVV sobre su MA100 (2 puntos, S&P Momentum Bearish hace 21 sesiones e IVV a -8.2% de su SMA50) y dos ratios que quedan ~1% debajo de su MA100, Growth vs Value (banda 16) y Consumer Svcs vs Utils (banda 17). Sin IVV no hay reset.",
+  "insights": [
+   {
+    "title": "Se confirmó el tick a 30%: utilities sobre discrecional, pero sin acumulación",
+    "thesis": "Lo que ayer era riesgo se materializó: RSPD/IDU pasó de 53 a 17 dentro de la banda y el componente Services vs Utilities perdió su punto. XLU e IDU son los mayores escaladores del universo (+104 y +100 posiciones), pero cotizan bajo su SMA50 (-2.5% y -3.1%) con net20 negativo o nulo. No es demanda defensiva: caen menos que el resto. Sirve como señal de régimen, no como trade.",
+    "evidence": [
+     "Consumer Svcs vs Utils Neutral 17, flip Bullish→Neutral 2026-12-14",
+     "XLU rank 14, climb30 104, vs_sma50 -2.45, net20 -1",
+     "IDU rank 13, climb30 100, vs_sma50 -3.08",
+     "RSPD/RSPS Bearish 10 sesiones"
+    ],
+    "instruments": [
+     {
+      "ticker": "XLU",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "No trade: rank alto sin acumulación. Solo cuenta si recupera la SMA50 con net20 positivo."
+     },
+     {
+      "ticker": "RSPD",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Discrecional equiponderado pierde tanto contra staples como contra utilities."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "Consumer Svcs vs Utils vuelve sobre 50 en la banda y recupera el punto del Trend.",
+    "status": "continuing"
+   },
+   {
+    "title": "Todo cae contra la duración: el único activo con tendencia es el Treasury largo",
+    "thesis": "Stocks vs Gold (100→74) y Stocks vs Commodities (100→93) salieron de Bullish aunque GLD (-13.5% m3) y GSG (-16.4% m3) están en caída libre. IVV pierde contra activos que también se hunden (IVV -9.3% m1, GLD -4.7%), y Wood vs Gold flipeó a Bearish. La lectura es deflacionaria y de aversión al riesgo: metales, commodities, acciones y crypto caen; solo la duración sube. TLT-SHY suma +3.6 m1 y IVV/TLT lleva 8 sesiones Bearish. Los análogos ya no son todos de 2008: suman 2022, 2015 y 2010. TLT subió a 20 sesiones en los 5 casos (mediana +2.6%). IVV fue positivo en solo 2 de 5 (mediana -0.3%), con un peor drawdown de -9.1%.",
+    "evidence": [
+     "Stocks vs Gold Neutral 74 (5 sesiones atrás 100)",
+     "Stocks vs Commodities Neutral 93, near Bullish edge",
+     "Wood vs Gold Bullish→Neutral→Bearish, 61→0 en 5 sesiones",
+     "TLT vs_sma50 +2.83, climb30 82; IEF +1.9",
+     "TLT - SHY m1 +3.57; TIP - IEF m1 -1.67",
+     "Análogos: TLT fwd_20 entre +0.94 y +4.93 en los 5; IVV positivo 40%"
+    ],
+    "instruments": [
+     {
+      "ticker": "IEF",
+      "direction": "long",
+      "horizon": "weeks",
+      "note": "Duración intermedia, con menos volatilidad que TLT para el mismo sesgo."
+     },
+     {
+      "ticker": "TLT",
+      "direction": "long",
+      "horizon": "weeks",
+      "note": "Tamaño chico: net20 -1, sin acumulación limpia."
+     },
+     {
+      "ticker": "GSG",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Commodities -11.1% bajo SMA50; la debilidad relativa de IVV no los vuelve compra."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "IVV/TLT vuelve a Neutral, TLT pierde su SMA50 o TLT-SHY m1 pasa a negativo.",
+    "status": "changed"
+   },
+   {
+    "title": "Growth vs Value Neutral es liquidación de value, no rotación a growth",
+    "thesis": "Growth vs Value salió de Bearish hoy (banda 16), pero porque IMCV cae -8.6% m1 con ATR expandido (1.45), contra -4.9% de IMCG. En large caps la tesis no cambia: ILCG-ILCV -0.6 m1 y -8.5 m3, XLK -12.8% bajo SMA50. Sobre Small vs Large, la tesis de ayer sigue en pie: bajó de 78 a 61 y queda apenas sobre su MA100, sosteniendo uno de los tres puntos del Trend.",
+    "evidence": [
+     "Growth vs Value Bearish→Neutral 2026-12-15, banda 16",
+     "IMCV m1 -8.62, atr_ratio 1.451; IMCG m1 -4.87",
+     "ILCG - ILCV m3 -8.5",
+     "Small vs Large Neutral 61 (78 hace 5 sesiones)",
+     "IWC rank 118, vs_sma50 -8.05"
+    ],
+    "instruments": [
+     {
+      "ticker": "IMCG",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "No trade: el par mejora por el lado equivocado."
+     },
+     {
+      "ticker": "IWC",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Micro caps sin tendencia ni acumulación."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "Growth vs Value supera 85 en la banda con IMCG sobre su SMA50, es decir, una suba propia y no un value cayendo.",
+    "status": "new"
+   }
+  ],
+  "watch_triggers": [
+   {
+    "signal": "Small Cap vs Large Cap (ISCB/ILCB)",
+    "current": "Neutral, banda 61 (78 hace 5 sesiones)",
+    "trigger": "Debajo de 50, cuando el ratio cruza su MA100",
+    "implication": "El Trend cae a 20%, el mínimo de 60 días, y quedan solo IVV/GLD e IVV/GSG sosteniendo el score. La luz sigue roja y no se abren breakouts en small caps; si rebota sobre 78, sigue sin ser señal mientras HYG/IEI siga Bearish."
+   }
+  ],
+  "contradictions": [
+   "QQQJ vs QQQ es el único par Bullish (17 sesiones) y sugiere apetito de riesgo, mientras FFTY/IVV y ARKK/IVV están Bearish y QQQJ cae -3.7% m1 bajo su SMA50. Confío en el lado Bearish: el Bullish de QQQJ es un artefacto de mega-tech cayendo más (XLK -17.6% m3, SOXX -23.6%), no compra de growth chico."
+  ],
+  "blind_spots": "Un giro en las expectativas de tasas o un dato de inflación que corte el rally de duración desarmaría la única tendencia viva (TLT/IEF) y dejaría al model sin refugio, algo que una lectura solo de precios no puede anticipar.",
+  "changes_vs_previous": "Trend 40%→30% por la pérdida del punto de Services vs Utilities, como se anticipó ayer. Matrix -8→-10 con cuatro flips: Growth vs Value Bearish→Neutral, Wood vs Gold Neutral→Bearish, Stocks vs Gold y Stocks vs Commodities Bullish→Neutral. Queda un solo par Bullish. Los análogos dejaron de ser todos de 2008 (ahora 2022, 2015 y 2010) y el dato de duración se volvió unánime. La luz sigue roja.",
+  "dashboard_one_liner": "Bonds d31/70 · Trend 30% (pierde RSPD/IDU) · Matrix -10, 1 Bullish · IVV pierde Bullish vs GLD/GSG · solo duración sube · Luz ROJA 0x · vigilar Small vs Large <50"
+ }
+}
