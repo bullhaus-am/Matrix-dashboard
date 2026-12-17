@@ -1,0 +1,162 @@
+{
+ "session": "2026-12-16",
+ "meta": {
+  "profile": "daily",
+  "label": "nota diaria",
+  "model_requested": "claude-opus-5-5",
+  "model_served": "claude-opus-5-5",
+  "fell_back": false,
+  "effort": "medium",
+  "web_search": false,
+  "stop_reason": "end_turn",
+  "request_id": null,
+  "elapsed_s": 59.3,
+  "usage": {
+   "input_tokens": 34233,
+   "output_tokens": 6377,
+   "cache_creation_input_tokens": 4718,
+   "cache_read_input_tokens": 0,
+   "cost_usd": 0.2881
+  },
+  "generated_at": "2026-12-17T04:42:20",
+  "source": "api"
+ },
+ "output": {
+  "headline": "Matrix -10 sin cambio neto: IVV/GLD vuelve a Bullish solo porque el oro cae más rápido, RSPD/IDU confirma Bearish, y el próximo punto del Trend en riesgo es Small vs Large, a 0,2% de su MA100.",
+  "day_type": "transition",
+  "breakout_light": {
+   "color": "red",
+   "size_multiplier": "0",
+   "tilt_long": [
+    "IBB",
+    "INDA"
+   ],
+   "tilt_avoid": [
+    "FFTY",
+    "ARKK",
+    "XLK",
+    "SOXX",
+    "SLV",
+    "CPER",
+    "GBTC",
+    "ETHE",
+    "EEM",
+    "EWT",
+    "XLI"
+   ],
+   "rationale": "Tres de los cuatro pares de riesgo no ayudan. FFTY/IVV está Bearish hace 112 sesiones y ARKK/IVV hace 32. Small Cap vs Large Cap se fue de 100 a 58 en la banda en 5 sesiones. Solo QQQJ/QQQ sigue Bullish. El crédito no confirma: HYG/IEI está Bearish hace 5 sesiones y HYG-IEF da -2,39 en 1m. La amplitud colapsó: 18% de los sectores SPDR sobre la SMA50, 2% de los países y 0% de Style. El Trend está en 30% con 0 sesiones a ≥70%. No hay ningún contador hacia Stocks corriendo."
+  },
+  "regime_read": "Bonds, día 32 contra un promedio de 70 para regímenes Bonds (46%), con 51 sesiones seguidas debajo de 70%. No hay flip a la vista: hacen falta 20 sesiones consecutivas a ≥70% y el contador está en 0. El Trend tiene 3 de 10 puntos (Small vs Large, IVV/GLD, IVV/GSG) y necesita 4 más. El más cercano es Growth vs Value, Neutral en 29 de la banda, unos 0,6% bajo su MA100. Lo sigue RSPD/IDU, que recién rompió el borde Bearish. IVV vs MA100 (2 puntos) y HYG/IEI están lejos: IVV está 6,45% bajo la SMA50 y S&P Momentum Bearish hace 22 sesiones. Aun recuperando todo, el flip no llegaría antes de unas 20 sesiones desde el primer día a 70%. El máximo de 60 días es justamente 70%.",
+  "insights": [
+   {
+    "title": "IVV/GLD Bullish es un punto prestado por el colapso de metales, no apetito por acciones",
+    "thesis": "Ayer leímos la salida de IVV/GLD de Bullish como pérdida de un pilar; hoy volvió y cambio la lectura. El par sube porque el denominador se hunde: GLD está rank 118 con m3 -15,88, contra IVV en m3 -8,49. En 1m IVV cae más (-5,93 contra -5,05 de GLD). El punto del Trend se mantiene, pero no es una señal de riesgo. Es la misma liquidación que muestran SLV/GLD Bearish (60 sesiones), CPER/GLD Bearish y WOOD/GLD recién Bearish. Si el oro rebota, este punto y el de IVV/GSG (que cayó de 94 a 73 en la banda) se pueden ir juntos, y el Trend quedaría en 10%.",
+    "evidence": [
+     "IVV/GLD Neutral→Bullish 2026-12-16, sessions_in_current_signal 1",
+     "GLD rank 118, climb30 -68, m3 -15,88",
+     "SLV rank 128, m3 -35,14, net50 -9",
+     "IVV/GSG band 94→73 en 5 sesiones",
+     "SLV-GLD m3 -19,26"
+    ],
+    "instruments": [
+     {
+      "ticker": "GLD",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Sin tendencia (cx -0,41). El rebote del oro es el riesgo para el punto IVV/GLD, no una compra."
+     },
+     {
+      "ticker": "SLV",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Último del universo, net50 -9."
+     },
+     {
+      "ticker": "IVV",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "IVV/GLD Bullish no habilita largos en índice mientras S&P Momentum siga Bearish."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "Que IVV/GLD siga Bullish con S&P Momentum volviendo a Neutral, es decir, IVV entrando en la banda de ±1,5% de su MA100.",
+    "status": "changed"
+   },
+   {
+    "title": "Small vs Large se erosiona: es el próximo punto del Trend en caer",
+    "thesis": "El único punto de riesgo genuino que queda en el Trend es Small vs Large. Pasó de 100 a 58 en la banda en 5 sesiones, unos +0,2% sobre su MA100. Debajo de 50 el Trend baja a 20%, el mínimo de 60 días. Los small caps no muestran acumulación: IWC rank 117, ISCG con net20 -1, ISCV con m1 -7,09. Growth vs Value subiendo de 0 a 29 no lo compensa. Sigue siendo liquidación de value (IMCV m1 -6,71 contra IMCG -1,27), no rotación a growth; esa lectura de ayer sigue en pie.",
+    "evidence": [
+     "Small Cap vs Large Cap band 100→58, Neutral 5 sesiones",
+     "Growth vs Value band 0→29",
+     "IMCV m1 -6,71 vs IMCG m1 -1,27",
+     "IWC cx -0,41, rank 117"
+    ],
+    "instruments": [
+     {
+      "ticker": "IWC",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Microcaps sin tendencia ni acumulación."
+     },
+     {
+      "ticker": "ISCG",
+      "direction": "avoid",
+      "horizon": "days",
+      "note": "No hay breakouts de small caps mientras el par se dirija al borde."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "Que Small Cap vs Large Cap vuelva por encima de 85 en la banda o recupere Bullish.",
+    "status": "new"
+   },
+   {
+    "title": "Duración y defensivas: liderazgo relativo sin acumulación",
+    "thesis": "La lectura de ayer sigue en pie. Lo único con pendiente positiva en 1m es la duración: TLT +3,26 y TLT-SHY +2,62, con IVV/TLT Bearish hace 9 sesiones. RSPD/IDU pasó hoy a Bearish y confirma el punto perdido ayer. Pero XLU (climb30 100) e IDU (98) caen -4,9 en 1m con net20 -1 y 0: es caer menos, no comprar. Para breakouts no hay nada en defensivas. Los únicos con tendencia más acumulación son IBB (vs_sma50 +2,09, net50 3, mom_rank 1) e INDA (vs_sma50 +5,15, net50 5), y aun así con tamaño 0 por el semáforo.",
+    "evidence": [
+     "TLT m1 +3,26, vs_sma50 +1,72",
+     "IVV/TLT Bearish 9 sesiones",
+     "RSPD/IDU Neutral→Bearish 2026-12-16",
+     "XLU climb30 100, m1 -4,9, net20 -1",
+     "IBB net50 3, mom_rank 1"
+    ],
+    "instruments": [
+     {
+      "ticker": "TLT",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "Duración líder pero con net20 -1; no persigas."
+     },
+     {
+      "ticker": "XLU",
+      "direction": "avoid",
+      "horizon": "days",
+      "note": "Ranking por caer menos, sin acumulación."
+     },
+     {
+      "ticker": "IBB",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "Candidato número uno cuando el semáforo pase a yellow."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "Que IVV/TLT vuelva a Neutral con HYG/IEI saliendo de Bearish.",
+    "status": "continuing"
+   }
+  ],
+  "watch_triggers": [
+   {
+    "signal": "Small Cap vs Large Cap (ISCB/ILCB)",
+    "current": "Neutral, band_position 58 (≈+0,2% sobre MA100), venía de 100 hace 5 sesiones",
+    "trigger": "Debajo de 50: pierde el punto y el Trend cae a 20%. Debajo de 0: Bearish y Matrix -11.",
+    "implication": "Si cruza 50, mantené el semáforo en red y cerrá cualquier long de small/micro caps. Si rebota sobre 85, es la primera condición para pasar a yellow."
+   }
+  ],
+  "contradictions": [
+   "Los análogos dicen rebote: 80% con IVV positivo a 20 sesiones, mediana +7,64%, y el más cercano (2022-07-15, distancia 1,5) dio +10,88% con Trend +60 pts. El modelo dice Matrix -10 y semáforo red. Para el tamaño confío en el modelo. Ninguno de los 4 análogos en Bonds cambió de régimen en 20 sesiones. El 2008-08-21 tuvo un drawdown de -9,14%. Y IVV tiene atr_ratio 1,2, con volatilidad expandiéndose. Un rebote es posible, pero no es un breakout confirmable."
+  ],
+  "blind_spots": "La trayectoria de tasas y de la Fed define si la duración sigue liderando y si el oro deja de caer; ambas cosas sostienen o derriban los únicos puntos que le quedan al Trend, y este modelo no ve política monetaria.",
+  "changes_vs_previous": "IVV/GLD volvió de Neutral a Bullish, revirtiendo la salida de ayer, y RSPD/IDU pasó de Neutral a Bearish. Matrix -10 y Trend 30% sin cambios. Small vs Large siguió bajando en la banda (58) y Growth vs Value subió a 29. El semáforo sigue en red, 0x.",
+  "dashboard_one_liner": "Bonds d32/70, Trend 30%, Matrix -10. IVV/GLD Bullish por caída del oro; Small vs Large a 0,2% de perder su punto. Semáforo red, 0x."
+ }
+}
