@@ -1,0 +1,147 @@
+{
+ "session": "2026-12-22",
+ "meta": {
+  "profile": "daily",
+  "label": "nota diaria",
+  "model_requested": "claude-opus-5-5",
+  "model_served": "claude-opus-5-5",
+  "fell_back": false,
+  "effort": "medium",
+  "web_search": false,
+  "stop_reason": "end_turn",
+  "request_id": null,
+  "elapsed_s": 53.9,
+  "usage": {
+   "input_tokens": 33939,
+   "output_tokens": 5498,
+   "cache_creation_input_tokens": 4718,
+   "cache_read_input_tokens": 0,
+   "cost_usd": 0.2693
+  },
+  "generated_at": "2026-12-23T04:42:34",
+  "source": "api"
+ },
+ "output": {
+  "headline": "ARKK/IVV cae a Bearish y Growth vs Value pierde su punto de Trend: el Trend Score baja a 20%, mínimo de 60 sesiones, y el rebote de diciembre queda sin un solo par de riesgo de su lado salvo QQQJ/QQQ.",
+  "day_type": "transition",
+  "breakout_light": {
+   "color": "red",
+   "size_multiplier": "0",
+   "tilt_long": [
+    "XLV",
+    "IYH",
+    "IHE",
+    "XLU",
+    "IDU",
+    "XLRE",
+    "VNQ",
+    "INDA"
+   ],
+   "tilt_avoid": [
+    "ARKK",
+    "FFTY",
+    "IWC",
+    "GBTC",
+    "ETHE",
+    "SLV",
+    "CPER",
+    "SOXX",
+    "XLK"
+   ],
+   "rationale": "Tres de los cuatro pares de riesgo están Bearish: FFTY/IVV (116 sesiones), ARKK/IVV (flip hoy) y Small Cap vs Large Cap (2 sesiones, banda 61→0 en 5 días). Solo QQQJ/QQQ sigue Bullish. HYG/IEI está Neutral en 15, sin confirmar. Trend en 20% y Matrix en -8 con 11 Bearish. Breadth fina: Country/Region con 7% sobre SMA50 y Style con 14%. Lo único con tendencia más acumulación es defensivo: XLV net50 2, IHE net50 3, INDA net50 5. XLU/IDU/XLRE/VNQ escalan 84-91 puestos en 30 días, pero sin acumulación neta. Tamaño 0 en breakouts nuevos; los tilts son para la watchlist."
+  },
+  "regime_read": "Bonds día 36 contra un promedio de 70 sesiones para Bonds (51%), con 55 sesiones bajo 70% y 0 arriba: no hay cuenta regresiva a Stocks y el flip más temprano está a más de 20 sesiones de que el Trend toque 70%. Para llegar a 70% hacen falta 5 puntos más. IVV tiene que recuperar su MA100 (2 pts, hoy Bearish, más de 1,5% abajo) y además entrar 3 de estos: HYG/IEI (Neutral en 15, ~1% bajo su MA100), Growth vs Value (Neutral en 23, ~0,8% abajo), Small vs Large, RSPD/RSPS y RSPD/IDU, los tres Bearish. Con el máximo de 60 días en 70% y hoy en 20%, el régimen Bonds tiene recorrido.",
+  "insights": [
+   {
+    "title": "ARKK/IVV cruzó el borde: el rally de growth de diciembre no movió los ratios",
+    "thesis": "Ayer ARKK/IVV estaba en 15. Hoy flipea a Bearish pese a que ARKK sube 18,3% en el mes y está 3,9% sobre la EMA20. El ratio contra IVV sigue debajo de su MA100: es rebote dentro de una tendencia relativa bajista (cx -0,27, climb30 -76, net50 -5). En el mismo día IMCG/IMCV pierde el punto de Trend. El par de Matrix sigue Neutral en 23, pero ya debajo de la MA100. ILCG-ILCV muestra +6,7 en 1 mes contra -10,8 en 3 meses. La tesis de ayer sobre un rebote de riesgo frágil se confirmó en la mitad growth.",
+    "evidence": [
+     "ARKK/IVV Neutral→Bearish 2026-12-22",
+     "Trend Score 30%→20%, Growth vs Value points 1→0",
+     "IMCG/IMCV banda 23 (16 hace 5 sesiones)",
+     "ARKK m1 +18,3%, m3 -15,4%, net50 -5",
+     "ILCG-ILCV m1 +6,7 / m3 -10,8"
+    ],
+    "instruments": [
+     {
+      "ticker": "ARKK",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Rebote sin acumulación (net20 0) con el par Bearish; no comprar breakouts."
+     },
+     {
+      "ticker": "QQQ",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "net50 -7 y rank 75; la suba del mes es contra-tendencia."
+     },
+     {
+      "ticker": "IMCG",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "Si IMCG/IMCV vuelve sobre 50 en la banda, recupera el punto de Trend."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "ARKK/IVV vuelve a Neutral y IMCG/IMCV sube sobre 50 en la banda con Growth vs Value de nuevo en 1 punto.",
+    "status": "changed"
+   },
+   {
+    "title": "Crédito: HYG/IEI es el único par de riesgo que no rompió",
+    "thesis": "Sigue en pie: HYG/IEI aguanta en 15 con edge flag near Bearish, igual que ayer, cuando ARKK/IVV y Small vs Large ya cayeron. HYG está prácticamente plano (vs_sma50 -0,25, net20 0, HYG-IEF m1 +0,27). El crédito no está liderando la caída, pero tampoco acompaña el rebote. Si cede, la lectura risk-off queda completa y el Matrix va a -9.",
+    "evidence": [
+     "HYG/IEI Neutral banda 15 (0 hace 5 sesiones), 4 sesiones en Neutral",
+     "HYG vs_sma50 -0,25, net50 0",
+     "HYG-IEF m1 +0,27 / m3 -3,82",
+     "EMB-IEF m3 -4,99"
+    ],
+    "instruments": [
+     {
+      "ticker": "HYG",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "Es la variable que decide si el luz roja se profundiza o empieza a aflojar."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "HYG/IEI sube sobre 50 en la banda: el crédito se desacopla del resto de los pares de riesgo y deja de confirmar el Bonds.",
+    "status": "continuing"
+   },
+   {
+    "title": "Análogos: IVV rebota, el régimen no cambia",
+    "thesis": "De los 5 análogos, los 3 que estaban en Bonds (2012-06-28, 2012-06-07, 2022-07-22) terminaron en Bonds a 20 sesiones. Esto pasó aun con el Trend subiendo hasta 30 puntos y con IVV en +4,5%, +3,1% y +6,8%. Los dos flips del set fueron Stocks→Bonds. La mediana de IVV a 20 sesiones es +4,45% con 100% positivos y peor drawdown de -3,55%. El dato útil para breakouts es otro: un rebote de índice en Bonds no resetea el régimen en un mes. El mejor análogo (1,35) compara solo 14 pares, sin ARKK, FFTY ni QQQJ, justo los que hoy deciden. El de 17 pares (2022-07-22) difiere en Small vs Large y QQQJ/QQQ.",
+    "evidence": [
+     "3/5 análogos en Bonds, 0 flips a Stocks en 20 sesiones",
+     "Mediana IVV fwd_20 +4,45%, rango 0,44 a 6,83",
+     "2022-07-22: Trend +30 pts y Matrix +7 en 20 sesiones, sigue Bonds",
+     "pairs_compared 14 en 4 de 5 análogos"
+    ],
+    "instruments": [
+     {
+      "ticker": "IVV",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "Base rate de rebote, no señal: no hay trade direccional mientras S&P Momentum siga Bearish."
+     }
+    ],
+    "conviction": "low",
+    "invalidation": "S&P Momentum vuelve a Neutral y el Trend sube a 50% o más en las próximas 10 sesiones: eso sí empezaría a parecerse a un camino hacia el flip.",
+    "status": "new"
+   }
+  ],
+  "watch_triggers": [
+   {
+    "signal": "High Yield vs Treasuries (HYG/IEI)",
+    "current": "Neutral, banda 15, edge flag near Bearish",
+    "trigger": "Cruce a Bearish (banda 0) o subida sobre 50",
+    "implication": "Si cruza a Bearish, el luz roja queda confirmado por crédito: cero breakouts y salir de exposición beta residual. Si sube sobre 50 junto con IMCG/IMCV recuperando el punto, es la primera condición para pasar a amarillo."
+   }
+  ],
+  "contradictions": [
+   "IVV/GLD (banda 74→100) e IVV/GSG (93→100) en Bullish son los únicos 2 puntos del Trend. Los ganan porque GLD (m3 -16%, rank 118) y GSG (m3 -9,9%) se hunden, no porque IVV sea fuerte: S&P Momentum está Bearish hace 26 sesiones y CPER/GLD y SLV/GLD también. Confío en los pares de riesgo, no en esos dos puntos: son prestados por la debilidad de los metales."
+  ],
+  "blind_spots": "La liquidez de fin de año y el rebalanceo de diciembre pueden mover ratios dentro de la banda de ±1,5% con poco volumen. Eso expone sobre todo a HYG/IEI en 15 y a IMCG/IMCV en 23, y el modelo no ve flujos ni el dólar que los está moviendo.",
+  "changes_vs_previous": "ARKK/IVV pasó de Neutral en 15 a Bearish. Growth vs Value perdió su punto y el Trend bajó de 30% a 20%. El Matrix pasó de -7 a -8. HYG/IEI sigue en 15 sin romper. Wood vs Gold quedó Neutral en 59 (0 hace 5 sesiones): el whipsaw de ayer todavía no se resuelve. El luz sigue rojo.",
+  "dashboard_one_liner": "Rojo, 0x. ARKK/IVV a Bearish y Trend 20% (mín. 60d). Bonds día 36/70, sin countdown. Solo HYG/IEI (banda 15) separa al crédito de confirmar. Tilt: XLV, IHE, XLU, INDA."
+ }
+}
