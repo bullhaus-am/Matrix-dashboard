@@ -3430,5 +3430,10 @@
     "date": "Dec 22, 2026",
     "score": 0.2,
     "regime": "Bonds"
+  },
+  {
+    "date": "Dec 23, 2026",
+    "score": 0.2,
+    "regime": "Bonds"
   }
 ]
