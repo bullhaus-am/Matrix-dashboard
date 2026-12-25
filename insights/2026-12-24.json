@@ -1,0 +1,163 @@
+{
+ "session": "2026-12-24",
+ "meta": {
+  "profile": "daily",
+  "label": "nota diaria",
+  "model_requested": "claude-opus-5-5",
+  "model_served": "claude-opus-5-5",
+  "fell_back": false,
+  "effort": "medium",
+  "web_search": false,
+  "stop_reason": "end_turn",
+  "request_id": null,
+  "elapsed_s": 61.3,
+  "usage": {
+   "input_tokens": 33699,
+   "output_tokens": 6395,
+   "cache_creation_input_tokens": 4718,
+   "cache_read_input_tokens": 0,
+   "cost_usd": 0.2863
+  },
+  "generated_at": "2026-12-25T04:43:56",
+  "source": "api"
+ },
+ "output": {
+  "headline": "Transición con letra chica: S&P Momentum e IVV/TLT pasan de Bearish a Neutral y la Matrix sube de -8 a -5, pero el Trend Score sigue en 20%, IVV queda pegado al borde Bearish (3) y 3 de los 4 pares de riesgo siguen Bearish, así que el semáforo sigue en rojo.",
+  "day_type": "transition",
+  "breakout_light": {
+   "color": "red",
+   "size_multiplier": "0",
+   "tilt_long": [
+    "XLV",
+    "IYH",
+    "IBB",
+    "INDA",
+    "SPLV",
+    "IHE"
+   ],
+   "tilt_avoid": [
+    "GBTC",
+    "ETHE",
+    "SLV",
+    "GLD",
+    "CPER",
+    "FFTY",
+    "ARKK",
+    "SOXX",
+    "EWT"
+   ],
+   "rationale": "Pares de riesgo: FFTY/IVV Bearish hace 118 sesiones, ARKK/IVV Bearish desde el 2026-12-22, Small Cap vs Large Cap Bearish desde el 2026-12-21. Solo QQQJ/QQQ sigue Bullish. Trend Score 20%, con 0 sesiones ≥70%. El crédito mejora pero no confirma: HYG/IEI Neutral en 23 (venía de 5). El rebote es de corto plazo y con distribución: IVV tiene net50 -3, QQQ -6 y XLI -6. La breadth sobre SMA50 es 32% en Country/Region y 37% en Industry/Sector. El liderazgo es defensivo: XLP, XLV e IYH en los rangos 1, 2 y 5, y XLU/IDU con climb30 de 88/80. Sin pares de riesgo en Neutral o Bullish no hay base para sizing en breakouts."
+  },
+  "regime_read": "Bonds, día 38 contra un promedio de 70 sesiones para Bonds (54% del ciclo); el countdown hacia Stocks ni arrancó, con 0 sesiones ≥70% y 57 seguidas por debajo. Para llegar a 70% faltan 5 puntos. Hace falta que IVV recupere su MA100 (está ~1,4% abajo, 2 pts), que HYG/IEI suba ~0,8% (1 pt), que IMCG/IMCV suba ~0,9% (1 pt) y que la MA100 de IVV vuelva a subir (1 pt). Aun con todo eso a la vez, quedan 20 sesiones de conteo: el flip más temprano posible cae a fines de enero, cerca del día 60 del régimen. En los análogos que estaban en Bonds (2012-07-12, 2012-06-21, 2015-12-15) ninguno pasó a Stocks dentro de 20 sesiones.",
+  "insights": [
+   {
+    "title": "IVV vuelve a la banda, pero es un rebote en tendencia bajista",
+    "thesis": "Los flips de hoy explican la mejora de la Matrix de -8 a -5. S&P Momentum y S&P vs Treasuries 20YR pasan a Neutral y Wood vs Gold a Bullish. Ninguno movió el Trend Score: IVV sigue debajo de su MA100, en band_position 3. El precio de corto plazo mejoró (IVV vs_ema20 2,38%, m1 3,3%). La estructura no acompaña: IVV está en rank 68 con climb30 -45 y net50 -3, y QQQ tiene net50 -6. El análogo más cercano, 2012-07-12 (distancia 2,589, solo difiere en IVV/TLT), dio +5,36% en 20 sesiones sin flip de régimen. En el set completo la mediana de IVV a 20 sesiones es -0,79%, con rango de -6,19% a 5,36%. Es base rate, no pronóstico: la mitad del set sube y la otra mitad corrige.",
+    "evidence": [
+     "S&P Momentum Neutral, band_position 3, 1 sesión",
+     "IVV/TLT Neutral, band_position 22",
+     "Matrix -8 → -5",
+     "IVV rank 68, climb30 -45, net50 -3",
+     "Análogos: 40% con IVV positivo a 20 sesiones, peor drawdown -10,21% (2015-08-06)"
+    ],
+    "instruments": [
+     {
+      "ticker": "IVV",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "Sin trade hasta que S&P Momentum pase el borde Bullish; un retorno a Bearish anula la mejora del día."
+     },
+     {
+      "ticker": "QQQ",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "m1 6,88% con net50 -6: suba con distribución."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "S&P Momentum Bullish (IVV más de 1,5% sobre su MA100) con HYG/IEI arriba de 50 en band_position.",
+    "status": "new"
+   },
+   {
+    "title": "Los Bullish de la Matrix son oro y commodities cayendo, no acciones subiendo",
+    "thesis": "Tres de los cuatro Bullish (IVV/GLD, IVV/GSG y Wood vs Gold) tienen al oro o a los commodities en el denominador. GLD está en rank 118 con -15,5% a 3 meses, GSG en -11,4% y SLV es el último del universo (rank 128, -34,1%). WOOD en sí cae -12% a 3 meses, así que el flip de Wood vs Gold es debilidad del oro, no reflación. Los 2 puntos que sostienen el Trend Score vienen de ahí. Si el oro rebota, el score puede caer a 0% sin que las acciones bajen.",
+    "evidence": [
+     "Wood vs Gold Neutral → Bullish hoy con WOOD m3 -11,99%",
+     "GLD rank 118, vs_sma50 -5,47%",
+     "SLV rank 128, net50 -7",
+     "CPER/GLD Bearish hace 22 sesiones; spread CPER-GLD a 3 meses -3,85"
+    ],
+    "instruments": [
+     {
+      "ticker": "GLD",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Tendencia bajista con distribución (net50 -3)."
+     },
+     {
+      "ticker": "SLV",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Peor cx del universo (-0,74)."
+     },
+     {
+      "ticker": "GDX",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "m1 10,05% y net20 2 dentro de una caída de -15,4% a 3 meses; rebote sin tendencia, no se compra."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "GLD recupera su SMA50 e IVV/GLD vuelve a Neutral: los puntos del Trend Score serían frágiles por la vía contraria.",
+    "status": "new"
+   },
+   {
+    "title": "El crédito se descongela, el liderazgo sigue defensivo",
+    "thesis": "HYG/IEI subió de 5 a 23 en band_position en 5 sesiones y el spread HYG-IEF a 1 mes es +0,74. Es la única pata pro-riesgo que mejora con consistencia. Pero la rotación va hacia defensivos y real estate: XLU, VNQ, XLRE e IDU tienen climb30 de entre 80 y 88. Pasa a pesar de que TLT cae (m1 -1,84%, spread TLT-SHY a 1 mes -1,61), así que no es un trade de duración sino de calidad y baja beta. Ahí está la poca acumulación del universo: XLV net50 1, SPLV net50 2, IHE net50 2, INDA net50 4. Con el semáforo en rojo no hay breakouts nuevos; esta es la lista a mirar si pasa a amarillo.",
+    "evidence": [
+     "HYG/IEI Neutral 23, desde 5 hace 5 sesiones",
+     "XLU climb30 88, IDU 80, XLRE 80, VNQ 86",
+     "XLP rank 1, XLV rank 2, IYH rank 5",
+     "INDA rank 4, climb30 65, net50 4"
+    ],
+    "instruments": [
+     {
+      "ticker": "XLV",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "Rank 2 con acumulación positiva; primer candidato a 0,5x si el semáforo pasa a amarillo."
+     },
+     {
+      "ticker": "INDA",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "Mejor net50 del top 10, pero vs_ema20 -1,04%: esperar recuperación."
+     },
+     {
+      "ticker": "HYG",
+      "direction": "watch",
+      "horizon": "days",
+      "note": "Confirma solo si HYG/IEI pasa a Bullish."
+     }
+    ],
+    "conviction": "low",
+    "invalidation": "HYG/IEI vuelve a band_position ≤10 o a Bearish.",
+    "status": "new"
+   }
+  ],
+  "watch_triggers": [
+   {
+    "signal": "S&P Momentum (IVV vs su MA100)",
+    "current": "Neutral, band_position 3: IVV ~1,4% debajo de su MA100",
+    "trigger": "Si cierra debajo del borde Bearish, vuelve a Bearish. Si IVV sube ~1,4% y cierra sobre la MA100, el componente IVV vs MA100 suma 2 puntos (Trend 40%).",
+    "implication": "Si vuelve a Bearish, el rojo se confirma y la Matrix regresa a -6. Si recupera la MA100 con HYG/IEI ≥23, el semáforo pasa a amarillo 0,5x solo en XLV/IYH/SPLV; el countdown sigue en 0."
+   }
+  ],
+  "contradictions": [
+   "La breadth de corto plazo dice rally: 100% de los SPDR Sectors sobre EMA20, ARKK con m1 14,44% y XLK con 6,83%. La Matrix y el Trend dicen lo contrario: ARKK/IVV Bearish, Small Cap vs Large Cap Bearish y Trend en 20%. Confío en la Matrix porque ese rebote viene con distribución: ARKK tiene net50 -5, XLK -5 y QQQ -6, y menos del 40% de países e industrias está sobre su SMA50."
+  ],
+  "blind_spots": "La sesión del 24 de diciembre es media rueda con volumen fino y rebalanceo de fin de año, así que los tres flips de hoy y las cuentas de acumulación pueden revertirse con el volumen normal de enero.",
+  "changes_vs_previous": "Ayer fue día de continuidad con Matrix -8; hoy hay tres flips (S&P Momentum y S&P vs Treasuries 20YR de Bearish a Neutral, Wood vs Gold de Neutral a Bullish) y la Matrix sube a -5. HYG/IEI se despega del borde Bearish (de 16 a 23). El Trend Score sigue en 20%, sin cambio de componentes, y el semáforo se mantiene en rojo.",
+  "dashboard_one_liner": "Bonds día 38/70. Matrix -8→-5 por IVV y TLT, pero IVV pegado al borde Bearish (3) y 3/4 pares de riesgo Bearish. Trend 20%. Rojo, 0x breakouts."
+ }
+}
