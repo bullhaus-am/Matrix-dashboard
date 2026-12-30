@@ -1,0 +1,154 @@
+{
+ "session": "2026-12-29",
+ "meta": {
+  "profile": "daily",
+  "label": "nota diaria",
+  "model_requested": "claude-opus-5-5",
+  "model_served": "claude-opus-5-5",
+  "fell_back": false,
+  "effort": "medium",
+  "web_search": false,
+  "stop_reason": "end_turn",
+  "request_id": null,
+  "elapsed_s": 50.3,
+  "usage": {
+   "input_tokens": 33982,
+   "output_tokens": 5242,
+   "cache_creation_input_tokens": 4718,
+   "cache_read_input_tokens": 0,
+   "cost_usd": 0.2644
+  },
+  "generated_at": "2026-12-30T04:42:16",
+  "source": "api"
+ },
+ "output": {
+  "headline": "Copper vs Gold pasa de Bearish a Neutral y la Matrix sube a -5, pero es oro cayendo más rápido que cobre; Growth vs Value queda en 5 de la banda, a un paso del borde Bearish, y el semáforo sigue en rojo.",
+  "day_type": "transition",
+  "breakout_light": {
+   "color": "red",
+   "size_multiplier": "0",
+   "tilt_long": [
+    "XLV",
+    "XLP",
+    "IDU",
+    "XLU",
+    "VNQ",
+    "XLRE",
+    "SPLV"
+   ],
+   "tilt_avoid": [
+    "GBTC",
+    "ETHE",
+    "SLV",
+    "GLD",
+    "CPER",
+    "GDX",
+    "EWT",
+    "SOXX",
+    "ARKK",
+    "FFTY",
+    "IWC"
+   ],
+   "rationale": "Tres de los cuatro pares de riesgo están en Bearish: FFTY/IVV lleva 120 sesiones, Small Cap vs Large Cap 6 y ARKK/IVV 5. Solo QQQJ/QQQ está Bullish (26 sesiones). Trend Score en 20% con régimen Bonds en el día 40. S&P Momentum volvió a Bearish hace 2 sesiones. El crédito mejora apenas: HYG/IEI está Neutral en 23 de la banda, desde 15. Matrix en -5, con 9 pares Bearish contra 4 Bullish. No hay ningún argumento para abrir breakouts."
+  },
+  "regime_read": "Bonds va por el día 40, el 57% del promedio de 70 sesiones de un régimen Bonds; la racha bajo 70% suma 59 sesiones y no hay ni una sesión en o sobre el umbral, así que el flip a Stocks está como mínimo a 20 sesiones de la primera lectura de 70%. Para llegar a 70% faltan 5 puntos: IVV sobre su MA100 (2, hoy más de 1,5% abajo), la MA100 de IVV girando al alza (1), HYG/IEI sobre su MA100 (1, a unos 0,8% en el 23 de la banda) y Growth vs Value (1, a unos 1,35% en el 5 de la banda); el máximo de 60 días fue 70% y hoy estamos en 20%.",
+  "insights": [
+   {
+    "title": "Copper vs Gold a Neutral: es el oro que se hunde, no reflación",
+    "thesis": "Sigue en pie la tesis de ayer: los puntos y los Bullish del lado commodities miden la caída de los metales, no la fuerza de las acciones. El flip de Copper vs Gold a Neutral (12 de la banda) llega con CPER en -8,57% contra su SMA50 y net50 en -6. GLD cae a la par (m1 -3,04, vs_sma50 -7,21). El spread CPER-GLD a 1 mes es apenas +0,15. Wood vs Gold Bullish, IVV/GLD Bullish e IVV/GSG Bullish responden al mismo denominador. No leas este flip como señal cíclica.",
+    "evidence": [
+     "Copper vs Gold Bearish→Neutral el 2026-12-29, band 12",
+     "CPER vs_sma50 -8,57, net50 -6, rank 110",
+     "GLD rank 118, climb30 -52, m3 -15,32",
+     "SLV rank 128, m3 -33,17; SLV - GLD m3 -17,85",
+     "IVV/GLD e IVV/GSG aportan los únicos 2 puntos del Trend"
+    ],
+    "instruments": [
+     {
+      "ticker": "CPER",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "El Neutral se apoya en el denominador; no hay acumulación en CPER."
+     },
+     {
+      "ticker": "SLV",
+      "direction": "avoid",
+      "horizon": "weeks",
+      "note": "Último del universo, sin ninguna señal de giro."
+     },
+     {
+      "ticker": "GLD",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "Si GLD rebota, IVV/GLD e IVV/GSG peligran y el Trend puede bajar a 0-10%."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "CPER pasa a net20 positivo con Copper vs Gold por encima de 50 de la banda mientras GLD se estabiliza sobre su EMA20.",
+    "status": "continuing"
+   },
+   {
+    "title": "Growth vs Value al borde mientras el crédito mejora",
+    "thesis": "Growth vs Value pasó de 69 a 5 de la banda en cinco sesiones, de 14 ayer a 5 hoy. El rebote de tecnología no alcanza a las mid caps growth: ILCG-ILCV hace +3,56 a 1 mes, pero IMCG/IMCV cae. En paralelo HYG/IEI sube de 15 a 23 de la banda. Es crédito tranquilo con apetito de riesgo que se retira. Si Growth vs Value cruza el borde, la Matrix vuelve a -6 y se aleja otro de los puntos que faltan para el 70%.",
+    "evidence": [
+     "Growth vs Value Neutral, band 5 (hace 5 sesiones 69), edge_flag near Bearish edge",
+     "HYG/IEI Neutral, band 23 (hace 5 sesiones 15)",
+     "IMCG rank 57, net20 0; IMCV rank 22",
+     "ILCG-ILCV m1 +3,56, m3 -11,65"
+    ],
+    "instruments": [
+     {
+      "ticker": "IMCG",
+      "direction": "avoid",
+      "horizon": "days",
+      "note": "Ningún breakout growth mid cap con el par en el borde."
+     },
+     {
+      "ticker": "HYG",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "Es el único componente del Trend que se mueve a favor."
+     }
+    ],
+    "conviction": "medium",
+    "invalidation": "Growth vs Value vuelve por encima de 50 de la banda en dos sesiones.",
+    "status": "continuing"
+   },
+   {
+    "title": "Los análogos en Bonds no flipan en 20 sesiones",
+    "thesis": "Los cinco análogos dan 80% de IVV positivo a 20 sesiones, con una mediana de +3,07%. El 40% de flips corresponde a análogos que estaban en Stocks y pasaron a Bonds (2012-05-16 y 2013-04-22), no al revés. Los tres que estaban en Bonds (2012-07-16, 2012-06-07 y 2018-11-12) siguieron en Bonds a 20 sesiones, con IVV en +3,93%, +3,07% y -2,56%. La lectura es que puede haber rebote de índice sin cambio de régimen. Eso no justifica sizing de breakouts.",
+    "evidence": [
+     "summary: pct_ivv_positive_20 80, median_ivv_20 +3,07",
+     "Análogos en Bonds: 0 de 3 con flip a 20 sesiones",
+     "2018-11-12: IVV -2,56 a 20 sesiones, drawdown -3,35",
+     "worst_ivv_drawdown_20 -3,55"
+    ],
+    "instruments": [
+     {
+      "ticker": "IVV",
+      "direction": "watch",
+      "horizon": "weeks",
+      "note": "Un rebote es posible, pero no trade mientras S&P Momentum siga Bearish."
+     }
+    ],
+    "conviction": "low",
+    "invalidation": "El Trend Score sube a 50% o más con IVV de vuelta dentro de la banda de su MA100.",
+    "status": "new"
+   }
+  ],
+  "watch_triggers": [
+   {
+    "signal": "Growth vs Value (IMCG/IMCV)",
+    "current": "Neutral, 5 de la banda",
+    "trigger": "Cruza 0 y pasa a Bearish; en sentido contrario, una vuelta por encima de 50 de la banda",
+    "implication": "Si flipa a Bearish: Matrix a -6, el rojo se mantiene y la inclinación sigue en defensivos (XLV, XLP, IDU). Si rebota por encima de 50 junto con HYG/IEI por encima de 50: revisar si pasa a amarillo, siempre que S&P Momentum vuelva a la banda."
+   }
+  ],
+  "contradictions": [
+   "La amplitud de corto plazo luce sana: 100% de los SPDR Sectors sobre su EMA20, 86% de Style e IVV +1,47% sobre su EMA20. Pero la Matrix está en -5 y el Trend en 20%. Confío en la Matrix: el rebote no tiene acumulación (IVV net50 -3, QQQ net50 -5, mediana net20 de los sectores -1) y S&P Momentum volvió a Bearish en dos sesiones."
+  ],
+  "blind_spots": "Los flujos de fin de año y el rebalanceo de enero, con liquidez fina, pueden mover IVV y los ratios de riesgo de forma sin señal, y la lectura más expuesta es Growth vs Value en el borde.",
+  "changes_vs_previous": "Copper vs Gold pasó de Bearish a Neutral (band 12) y la Matrix subió de -6 a -5. Growth vs Value siguió cayendo de 14 a 5 en la banda. HYG/IEI quedó en 23 (15 hace 5 sesiones). IVV/TLT sigue near Bearish edge en 15. Trend Score sin cambios en 20% y semáforo sin cambios en rojo.",
+  "dashboard_one_liner": "Bonds día 40/70, Trend 20%, Matrix -5. Copper vs Gold a Neutral por caída del oro; Growth vs Value en 5 al borde Bearish. Rojo: 0x breakouts, solo defensivos."
+ }
+}
